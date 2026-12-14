@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252pt" height="263pt" viewBox="0 0 252 263" role="img">
+<title>Cross-domain dataset profiles</title><desc>Nine axes share the frozen zero-to-one scale. D08 interval marks are offset tangentially to separate series.</desc>
+<rect width="252" height="263" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="126" y="14" text-anchor="middle" font-size="11" font-weight="bold" fill="#19232D">Cross-domain dataset profiles</text>
+<polygon points="126.000,90.750 138.374,95.254 144.958,106.657 142.671,119.625 132.584,128.089 119.416,128.089 109.329,119.625 107.042,106.657 113.626,95.254" fill="none" stroke="#C9D0D6" stroke-width="0.5"/>
+<text x="133.0" y="95.8" text-anchor="start" font-size="5.3" font-weight="normal" fill="#5B6470">0.25</text>
+<polygon points="126.000,71.500 150.747,80.507 163.915,103.315 159.342,129.250 139.168,146.178 112.832,146.178 92.658,129.250 88.085,103.315 101.253,80.507" fill="none" stroke="#C9D0D6" stroke-width="0.5"/>
+<text x="133.0" y="76.5" text-anchor="start" font-size="5.3" font-weight="normal" fill="#5B6470">0.5</text>
+<polygon points="126.000,52.250 163.121,65.761 182.873,99.972 176.013,138.875 145.752,164.267 106.248,164.267 75.987,138.875 69.127,99.972 88.879,65.761" fill="none" stroke="#C9D0D6" stroke-width="0.5"/>
+<text x="133.0" y="57.2" text-anchor="start" font-size="5.3" font-weight="normal" fill="#5B6470">0.75</text>
+<polygon points="126.000,33.000 175.495,51.015 201.830,96.629 192.684,148.500 152.336,182.356 99.664,182.356 59.316,148.500 50.170,96.629 76.505,51.015" fill="none" stroke="#C9D0D6" stroke-width="0.5"/>
+<text x="133.0" y="38.0" text-anchor="start" font-size="5.3" font-weight="normal" fill="#5B6470">1</text>
+<line x1="126.000" y1="110.000" x2="126.000" y2="33.000" stroke="#CFD5DB" stroke-width="0.5"/>
+<text x="126.0" y="24.8" text-anchor="middle" font-size="7.4" font-weight="bold" fill="#19232D">D01</text>
+<line x1="126.000" y1="110.000" x2="175.495" y2="51.015" stroke="#CFD5DB" stroke-width="0.5"/>
+<text x="182.4" y="45.4" text-anchor="middle" font-size="7.4" font-weight="bold" fill="#19232D">D02</text>
+<line x1="126.000" y1="110.000" x2="201.830" y2="96.629" stroke="#CFD5DB" stroke-width="0.5"/>
+<text x="212.4" y="97.4" text-anchor="middle" font-size="7.4" font-weight="bold" fill="#19232D">D03</text>
+<line x1="126.000" y1="110.000" x2="192.684" y2="148.500" stroke="#CFD5DB" stroke-width="0.5"/>
+<text x="202.0" y="156.5" text-anchor="middle" font-size="7.4" font-weight="bold" fill="#19232D">D04</text>
+<line x1="126.000" y1="110.000" x2="152.336" y2="182.356" stroke="#CFD5DB" stroke-width="0.5"/>
+<text x="156.0" y="195.1" text-anchor="middle" font-size="7.4" font-weight="bold" fill="#19232D">D05</text>
+<line x1="126.000" y1="110.000" x2="99.664" y2="182.356" stroke="#CFD5DB" stroke-width="0.5"/>
+<text x="96.0" y="195.1" text-anchor="middle" font-size="7.4" font-weight="bold" fill="#19232D">D06</text>
+<line x1="126.000" y1="110.000" x2="59.316" y2="148.500" stroke="#CFD5DB" stroke-width="0.5"/>
+<text x="50.0" y="156.5" text-anchor="middle" font-size="7.4" font-weight="bold" fill="#19232D">D07</text>
+<line x1="126.000" y1="110.000" x2="50.170" y2="96.629" stroke="#CFD5DB" stroke-width="0.5"/>
+<text x="39.6" y="97.4" text-anchor="middle" font-size="7.4" font-weight="bold" fill="#19232D">D08</text>
+<line x1="126.000" y1="110.000" x2="76.505" y2="51.015" stroke="#CFD5DB" stroke-width="0.5"/>
+<text x="69.6" y="45.4" text-anchor="middle" font-size="7.4" font-weight="bold" fill="#19232D">D09</text>
+<line x1="126.000" y1="73.052" x2="157.210" y2="72.805" stroke="#0072B2" stroke-width="1.3"/>
+<line x1="157.210" y1="72.805" x2="167.002" y2="102.770" stroke="#0072B2" stroke-width="1.3"/>
+<line x1="167.002" y1="102.770" x2="185.150" y2="144.150" stroke="#0072B2" stroke-width="1.3"/>
+<line x1="185.150" y1="144.150" x2="135.615" y2="136.416" stroke="#0072B2" stroke-width="1.3"/>
+<line x1="135.615" y1="136.416" x2="102.031" y2="175.853" stroke="#0072B2" stroke-width="1.3"/>
+<line x1="102.031" y1="175.853" x2="126.000" y2="110.000" stroke="#0072B2" stroke-width="1.3"/>
+<line x1="88.349" y1="65.130" x2="126.000" y2="73.052" stroke="#0072B2" stroke-width="1.3"/>
+<circle cx="126.000" cy="73.052" r="1.15" fill="#0072B2" stroke="#0072B2" stroke-width=".8"/>
+<circle cx="157.210" cy="72.805" r="1.15" fill="#0072B2" stroke="#0072B2" stroke-width=".8"/>
+<circle cx="167.002" cy="102.770" r="1.15" fill="#0072B2" stroke="#0072B2" stroke-width=".8"/>
+<circle cx="185.150" cy="144.150" r="1.15" fill="#0072B2" stroke="#0072B2" stroke-width=".8"/>
+<circle cx="135.615" cy="136.416" r="1.15" fill="#0072B2" stroke="#0072B2" stroke-width=".8"/>
+<circle cx="102.031" cy="175.853" r="1.15" fill="#0072B2" stroke="#0072B2" stroke-width=".8"/>
+<circle cx="126.000" cy="110.000" r="1.15" fill="#0072B2" stroke="#0072B2" stroke-width=".8"/>
+<line x1="95.519" y1="106.199" x2="89.396" y2="105.120" stroke="#0072B2" stroke-width="1.25"/>
+<line x1="95.172" y1="108.169" x2="95.866" y2="104.230" stroke="#0072B2" stroke-width="0.9"/>
+<line x1="89.048" y1="107.089" x2="89.743" y2="103.150" stroke="#0072B2" stroke-width="0.9"/>
+<circle cx="93.001" cy="105.755" r="2.2" fill="white" stroke="#0072B2" stroke-width=".8"/>
+<circle cx="88.349" cy="65.130" r="1.15" fill="#0072B2" stroke="#0072B2" stroke-width=".8"/>
+<line x1="43.000" y1="207.000" x2="62.000" y2="207.000" stroke="#0072B2" stroke-width="1.35"/>
+<text x="68" y="209.7" text-anchor="start" font-size="8.3" font-weight="normal" fill="#19232D">Nobel</text>
+<line x1="126.000" y1="71.693" x2="152.959" y2="77.871" stroke="#D55E00" stroke-width="1.3" stroke-dasharray="4 2"/>
+<line x1="152.959" y1="77.871" x2="161.371" y2="103.763" stroke="#D55E00" stroke-width="1.3" stroke-dasharray="4 2"/>
+<line x1="161.371" y1="103.763" x2="180.771" y2="141.622" stroke="#D55E00" stroke-width="1.3" stroke-dasharray="4 2"/>
+<line x1="180.771" y1="141.622" x2="135.720" y2="136.706" stroke="#D55E00" stroke-width="1.3" stroke-dasharray="4 2"/>
+<line x1="135.720" y1="136.706" x2="103.389" y2="172.124" stroke="#D55E00" stroke-width="1.3" stroke-dasharray="4 2"/>
+<line x1="103.389" y1="172.124" x2="126.000" y2="110.000" stroke="#D55E00" stroke-width="1.3" stroke-dasharray="4 2"/>
+<line x1="90.151" y1="67.277" x2="126.000" y2="71.693" stroke="#D55E00" stroke-width="1.3" stroke-dasharray="4 2"/>
+<circle cx="126.000" cy="71.693" r="1.15" fill="#D55E00" stroke="#D55E00" stroke-width=".8"/>
+<circle cx="152.959" cy="77.871" r="1.15" fill="#D55E00" stroke="#D55E00" stroke-width=".8"/>
+<circle cx="161.371" cy="103.763" r="1.15" fill="#D55E00" stroke="#D55E00" stroke-width=".8"/>
+<circle cx="180.771" cy="141.622" r="1.15" fill="#D55E00" stroke="#D55E00" stroke-width=".8"/>
+<circle cx="135.720" cy="136.706" r="1.15" fill="#D55E00" stroke="#D55E00" stroke-width=".8"/>
+<circle cx="103.389" cy="172.124" r="1.15" fill="#D55E00" stroke="#D55E00" stroke-width=".8"/>
+<circle cx="126.000" cy="110.000" r="1.15" fill="#D55E00" stroke="#D55E00" stroke-width=".8"/>
+<line x1="108.219" y1="105.291" x2="105.319" y2="104.780" stroke="#D55E00" stroke-width="1.25"/>
+<line x1="107.871" y1="107.260" x2="108.566" y2="103.321" stroke="#D55E00" stroke-width="0.9"/>
+<line x1="104.972" y1="106.749" x2="105.667" y2="102.810" stroke="#D55E00" stroke-width="0.9"/>
+<circle cx="107.558" cy="105.174" r="2.2" fill="white" stroke="#D55E00" stroke-width=".8"/>
+<circle cx="90.151" cy="67.277" r="1.15" fill="#D55E00" stroke="#D55E00" stroke-width=".8"/>
+<line x1="43.000" y1="220.000" x2="62.000" y2="220.000" stroke="#D55E00" stroke-width="1.35" stroke-dasharray="4 2"/>
+<text x="68" y="222.7" text-anchor="start" font-size="8.3" font-weight="normal" fill="#19232D">Flight 2</text>
+<text x="126" y="253" text-anchor="middle" font-size="6.5" font-weight="normal" fill="#19232D">D08: open marker = conditional; whisker = identification bounds</text>
+</g></svg>

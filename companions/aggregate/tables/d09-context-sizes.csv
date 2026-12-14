@@ -1,0 +1,168 @@
+evaluation,dataset,requested_size,effective_size,records_at_size,mean_fraction_in_stratum,zero_native_deficit_records_in_stratum
+cross_domain,Nobel,30,30,78,0.6223333333333333,100
+cross_domain,Nobel,30,31,1,0.6223333333333333,100
+cross_domain,Nobel,30,40,1,0.6223333333333333,100
+cross_domain,Nobel,30,43,1,0.6223333333333333,100
+cross_domain,Nobel,30,52,1,0.6223333333333333,100
+cross_domain,Nobel,30,54,1,0.6223333333333333,100
+cross_domain,Nobel,30,113,1,0.6223333333333333,100
+cross_domain,Nobel,30,139,1,0.6223333333333333,100
+cross_domain,Nobel,30,246,1,0.6223333333333333,100
+cross_domain,Nobel,30,297,1,0.6223333333333333,100
+cross_domain,Nobel,30,298,1,0.6223333333333333,100
+cross_domain,Nobel,30,350,1,0.6223333333333333,100
+cross_domain,Nobel,30,363,1,0.6223333333333333,100
+cross_domain,Nobel,30,1032,1,0.6223333333333333,100
+cross_domain,Nobel,30,1239,1,0.6223333333333333,100
+cross_domain,Nobel,30,2051,1,0.6223333333333333,100
+cross_domain,Nobel,30,2732,1,0.6223333333333333,100
+cross_domain,Nobel,30,3033,1,0.6223333333333333,100
+cross_domain,Nobel,30,3054,1,0.6223333333333333,100
+cross_domain,Nobel,30,3830,1,0.6223333333333333,100
+cross_domain,Nobel,30,3873,1,0.6223333333333333,100
+cross_domain,Nobel,30,4028,1,0.6223333333333333,100
+cross_domain,Nobel,30,5035,1,0.6223333333333333,100
+cross_domain,Nobel,100,100,83,0.7606999999999999,100
+cross_domain,Nobel,100,113,1,0.7606999999999999,100
+cross_domain,Nobel,100,139,1,0.7606999999999999,100
+cross_domain,Nobel,100,246,1,0.7606999999999999,100
+cross_domain,Nobel,100,297,1,0.7606999999999999,100
+cross_domain,Nobel,100,298,1,0.7606999999999999,100
+cross_domain,Nobel,100,350,1,0.7606999999999999,100
+cross_domain,Nobel,100,363,1,0.7606999999999999,100
+cross_domain,Nobel,100,1032,1,0.7606999999999999,100
+cross_domain,Nobel,100,1239,1,0.7606999999999999,100
+cross_domain,Nobel,100,2051,1,0.7606999999999999,100
+cross_domain,Nobel,100,2732,1,0.7606999999999999,100
+cross_domain,Nobel,100,3033,1,0.7606999999999999,100
+cross_domain,Nobel,100,3054,1,0.7606999999999999,100
+cross_domain,Nobel,100,3830,1,0.7606999999999999,100
+cross_domain,Nobel,100,3873,1,0.7606999999999999,100
+cross_domain,Nobel,100,4028,1,0.7606999999999999,100
+cross_domain,Nobel,100,5035,1,0.7606999999999999,100
+cross_domain,Flight 2,30,30,72,0.446,100
+cross_domain,Flight 2,30,31,2,0.446,100
+cross_domain,Flight 2,30,33,1,0.446,100
+cross_domain,Flight 2,30,34,2,0.446,100
+cross_domain,Flight 2,30,35,1,0.446,100
+cross_domain,Flight 2,30,36,2,0.446,100
+cross_domain,Flight 2,30,37,1,0.446,100
+cross_domain,Flight 2,30,38,1,0.446,100
+cross_domain,Flight 2,30,40,1,0.446,100
+cross_domain,Flight 2,30,50,1,0.446,100
+cross_domain,Flight 2,30,56,1,0.446,100
+cross_domain,Flight 2,30,60,1,0.446,100
+cross_domain,Flight 2,30,84,1,0.446,100
+cross_domain,Flight 2,30,126,1,0.446,100
+cross_domain,Flight 2,30,201,4,0.446,100
+cross_domain,Flight 2,30,300,2,0.446,100
+cross_domain,Flight 2,30,1130,1,0.446,100
+cross_domain,Flight 2,30,2600,2,0.446,100
+cross_domain,Flight 2,30,2700,1,0.446,100
+cross_domain,Flight 2,30,3700,1,0.446,100
+cross_domain,Flight 2,30,3712,1,0.446,100
+cross_domain,Flight 2,100,100,87,0.7242999999999999,100
+cross_domain,Flight 2,100,126,1,0.7242999999999999,100
+cross_domain,Flight 2,100,201,4,0.7242999999999999,100
+cross_domain,Flight 2,100,300,2,0.7242999999999999,100
+cross_domain,Flight 2,100,1130,1,0.7242999999999999,100
+cross_domain,Flight 2,100,2600,2,0.7242999999999999,100
+cross_domain,Flight 2,100,2700,1,0.7242999999999999,100
+cross_domain,Flight 2,100,3700,1,0.7242999999999999,100
+cross_domain,Flight 2,100,3712,1,0.7242999999999999,100
+controllability,Chain-oriented unary,30,30,75,0.5253333333333333,100
+controllability,Chain-oriented unary,30,32,1,0.5253333333333333,100
+controllability,Chain-oriented unary,30,33,1,0.5253333333333333,100
+controllability,Chain-oriented unary,30,34,1,0.5253333333333333,100
+controllability,Chain-oriented unary,30,38,1,0.5253333333333333,100
+controllability,Chain-oriented unary,30,100,2,0.5253333333333333,100
+controllability,Chain-oriented unary,30,120,2,0.5253333333333333,100
+controllability,Chain-oriented unary,30,126,2,0.5253333333333333,100
+controllability,Chain-oriented unary,30,128,1,0.5253333333333333,100
+controllability,Chain-oriented unary,30,138,2,0.5253333333333333,100
+controllability,Chain-oriented unary,30,140,2,0.5253333333333333,100
+controllability,Chain-oriented unary,30,142,2,0.5253333333333333,100
+controllability,Chain-oriented unary,30,146,2,0.5253333333333333,100
+controllability,Chain-oriented unary,30,148,1,0.5253333333333333,100
+controllability,Chain-oriented unary,30,154,1,0.5253333333333333,100
+controllability,Chain-oriented unary,30,300,2,0.5253333333333333,100
+controllability,Chain-oriented unary,30,1200,1,0.5253333333333333,100
+controllability,Chain-oriented unary,30,2500,1,0.5253333333333333,100
+controllability,Chain-oriented unary,100,100,81,0.7089,100
+controllability,Chain-oriented unary,100,120,2,0.7089,100
+controllability,Chain-oriented unary,100,126,2,0.7089,100
+controllability,Chain-oriented unary,100,128,1,0.7089,100
+controllability,Chain-oriented unary,100,138,2,0.7089,100
+controllability,Chain-oriented unary,100,140,2,0.7089,100
+controllability,Chain-oriented unary,100,142,2,0.7089,100
+controllability,Chain-oriented unary,100,146,2,0.7089,100
+controllability,Chain-oriented unary,100,148,1,0.7089,100
+controllability,Chain-oriented unary,100,154,1,0.7089,100
+controllability,Chain-oriented unary,100,300,2,0.7089,100
+controllability,Chain-oriented unary,100,1200,1,0.7089,100
+controllability,Chain-oriented unary,100,2500,1,0.7089,100
+controllability,Relational,30,30,74,0.435,100
+controllability,Relational,30,35,1,0.435,100
+controllability,Relational,30,38,1,0.435,100
+controllability,Relational,30,39,1,0.435,100
+controllability,Relational,30,40,1,0.435,100
+controllability,Relational,30,42,1,0.435,100
+controllability,Relational,30,55,1,0.435,100
+controllability,Relational,30,57,1,0.435,100
+controllability,Relational,30,61,1,0.435,100
+controllability,Relational,30,62,1,0.435,100
+controllability,Relational,30,69,1,0.435,100
+controllability,Relational,30,200,1,0.435,100
+controllability,Relational,30,201,3,0.435,100
+controllability,Relational,30,202,1,0.435,100
+controllability,Relational,30,300,4,0.435,100
+controllability,Relational,30,363,1,0.435,100
+controllability,Relational,30,2400,1,0.435,100
+controllability,Relational,30,2412,1,0.435,100
+controllability,Relational,30,2512,2,0.435,100
+controllability,Relational,30,2600,1,0.435,100
+controllability,Relational,30,3700,1,0.435,100
+controllability,Relational,100,100,84,0.6987000000000001,100
+controllability,Relational,100,200,1,0.6987000000000001,100
+controllability,Relational,100,201,3,0.6987000000000001,100
+controllability,Relational,100,202,1,0.6987000000000001,100
+controllability,Relational,100,300,4,0.6987000000000001,100
+controllability,Relational,100,363,1,0.6987000000000001,100
+controllability,Relational,100,2400,1,0.6987000000000001,100
+controllability,Relational,100,2412,1,0.6987000000000001,100
+controllability,Relational,100,2512,2,0.6987000000000001,100
+controllability,Relational,100,2600,1,0.6987000000000001,100
+controllability,Relational,100,3700,1,0.6987000000000001,100
+controllability,Balanced,30,30,72,0.48033333333333333,100
+controllability,Balanced,30,38,1,0.48033333333333333,100
+controllability,Balanced,30,39,1,0.48033333333333333,100
+controllability,Balanced,30,40,1,0.48033333333333333,100
+controllability,Balanced,30,55,1,0.48033333333333333,100
+controllability,Balanced,30,57,1,0.48033333333333333,100
+controllability,Balanced,30,61,1,0.48033333333333333,100
+controllability,Balanced,30,62,1,0.48033333333333333,100
+controllability,Balanced,30,69,1,0.48033333333333333,100
+controllability,Balanced,30,100,2,0.48033333333333333,100
+controllability,Balanced,30,126,1,0.48033333333333333,100
+controllability,Balanced,30,200,1,0.48033333333333333,100
+controllability,Balanced,30,201,3,0.48033333333333333,100
+controllability,Balanced,30,202,1,0.48033333333333333,100
+controllability,Balanced,30,300,3,0.48033333333333333,100
+controllability,Balanced,30,363,1,0.48033333333333333,100
+controllability,Balanced,30,1200,4,0.48033333333333333,100
+controllability,Balanced,30,2412,1,0.48033333333333333,100
+controllability,Balanced,30,2512,1,0.48033333333333333,100
+controllability,Balanced,30,2600,1,0.48033333333333333,100
+controllability,Balanced,30,3700,1,0.48033333333333333,100
+controllability,Balanced,100,100,82,0.6859999999999999,100
+controllability,Balanced,100,126,1,0.6859999999999999,100
+controllability,Balanced,100,200,1,0.6859999999999999,100
+controllability,Balanced,100,201,3,0.6859999999999999,100
+controllability,Balanced,100,202,1,0.6859999999999999,100
+controllability,Balanced,100,300,3,0.6859999999999999,100
+controllability,Balanced,100,363,1,0.6859999999999999,100
+controllability,Balanced,100,1200,4,0.6859999999999999,100
+controllability,Balanced,100,2412,1,0.6859999999999999,100
+controllability,Balanced,100,2512,1,0.6859999999999999,100
+controllability,Balanced,100,2600,1,0.6859999999999999,100
+controllability,Balanced,100,3700,1,0.6859999999999999,100

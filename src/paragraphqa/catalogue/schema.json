@@ -1,0 +1,596 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Enabling-KGRAG catalogue 0.1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "kg",
+    "ontology",
+    "components",
+    "configuration",
+    "statistics",
+    "limits",
+    "patterns",
+    "semantic_annotations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "kg": {
+      "$ref": "#/$defs/kg"
+    },
+    "ontology": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/kg"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "components": {
+      "type": "object"
+    },
+    "configuration": {
+      "type": "object"
+    },
+    "statistics": {
+      "type": "object"
+    },
+    "limits": {
+      "type": "object"
+    },
+    "patterns": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    },
+    "semantic_annotations": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  },
+  "$defs": {
+    "term": {
+      "type": "object",
+      "required": [
+        "kind",
+        "value"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "iri",
+            "variable",
+            "literal",
+            "bnode"
+          ]
+        },
+        "value": {
+          "type": "string"
+        },
+        "datatype": {
+          "type": "string"
+        },
+        "language": {
+          "type": "string"
+        }
+      }
+    },
+    "triple": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "$ref": "#/$defs/term"
+      }
+    },
+    "node": {
+      "type": "object",
+      "required": [
+        "id",
+        "term",
+        "label"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "term": {
+          "$ref": "#/$defs/term"
+        },
+        "label": {
+          "type": "string"
+        }
+      }
+    },
+    "edge": {
+      "type": "object",
+      "required": [
+        "id",
+        "source",
+        "target",
+        "predicate",
+        "label",
+        "kind",
+        "directed"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "target": {
+          "type": "string"
+        },
+        "predicate": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "relation",
+            "type"
+          ]
+        },
+        "directed": {
+          "const": true
+        }
+      }
+    },
+    "guard": {
+      "type": "object",
+      "required": [
+        "node",
+        "kind",
+        "value"
+      ],
+      "properties": {
+        "node": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "iri",
+            "blank",
+            "literal",
+            "datatype",
+            "language"
+          ]
+        },
+        "value": {
+          "type": "string"
+        }
+      }
+    },
+    "view": {
+      "type": "object",
+      "required": [
+        "nodes",
+        "edges",
+        "guards",
+        "root"
+      ],
+      "properties": {
+        "nodes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/node"
+          }
+        },
+        "edges": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/edge"
+          }
+        },
+        "guards": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/guard"
+          }
+        },
+        "root": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "kg": {
+      "type": "object",
+      "required": [
+        "role",
+        "source",
+        "format",
+        "file_sha256",
+        "graph_sha256",
+        "triples",
+        "resources",
+        "predicates",
+        "explicit_classes",
+        "blank_nodes",
+        "literals",
+        "namespaces",
+        "parse_warnings",
+        "lexical_subjects"
+      ],
+      "properties": {
+        "canonicalization": {"enum": ["paragraphqa-legacy-n3/1", "paragraphqa-experimental-component-c14n/1"]},
+        "role": {
+          "enum": [
+            "instances",
+            "ontology"
+          ]
+        },
+        "source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "format": {
+          "enum": [
+            "turtle",
+            "nt",
+            "rdflib-graph"
+          ]
+        },
+        "file_sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "graph_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "triples": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "resources": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "predicates": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "blank_nodes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "literals": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "lexical_subjects": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "explicit_classes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "namespaces": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          }
+        },
+        "parse_warnings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "message",
+              "count"
+            ],
+            "properties": {
+              "message": {
+                "type": "string"
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "required": [
+        "witness_status",
+        "support_status",
+        "distinct_bindings",
+        "distinct_proofs",
+        "images_by_variable",
+        "injective_mni",
+        "distinct_centers",
+        "budget_exceeded",
+        "bindings_lower_bound"
+      ],
+      "properties": {
+        "witness_status": {
+          "enum": [
+            "verified",
+            "invalid",
+            "missing"
+          ]
+        },
+        "support_status": {
+          "enum": [
+            "unknown",
+            "partial",
+            "exact",
+            "error"
+          ]
+        },
+        "budget_exceeded": {
+          "type": "boolean"
+        },
+        "images_by_variable": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "distinct_bindings": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "distinct_proofs": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "injective_mni": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "distinct_centers": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "bindings_lower_bound": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "required": [
+        "identifiers",
+        "graph",
+        "topology",
+        "provenance",
+        "possible_roots",
+        "observed_profiles",
+        "evidence",
+        "validation",
+        "effective_constraints",
+        "question_roles"
+      ],
+      "properties": {
+        "identifiers": {
+          "type": "object",
+          "required": [
+            "topology_id",
+            "structural_pattern_id",
+            "semantic_pattern_id",
+            "rooted_pattern_id",
+            "template_id"
+          ],
+          "properties": {
+            "topology_id": {
+              "type": "string"
+            },
+            "structural_pattern_id": {
+              "type": "string"
+            },
+            "semantic_pattern_id": {
+              "type": "string"
+            },
+            "rooted_pattern_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "template_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "graph": {
+          "$ref": "#/$defs/view"
+        },
+        "topology": {
+          "type": "object",
+          "required": [
+            "family",
+            "tags",
+            "connected_components"
+          ],
+          "properties": {
+            "family": {
+              "type": "string"
+            },
+            "tags": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "connected_components": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "provenance": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "method",
+              "origin"
+            ],
+            "properties": {
+              "method": {
+                "type": "string"
+              },
+              "origin": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "possible_roots": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "node_ids",
+              "distinct_centers"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "node_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "distinct_centers": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "observed_profiles": {
+          "type": "object"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "binding",
+              "triples"
+            ],
+            "properties": {
+              "binding": {
+                "type": "object",
+                "additionalProperties": {
+                  "$ref": "#/$defs/term"
+                }
+              },
+              "triples": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/triple"
+                }
+              }
+            }
+          }
+        },
+        "validation": {
+          "$ref": "#/$defs/validation"
+        },
+        "effective_constraints": {
+          "type": "object",
+          "required": [
+            "types",
+            "guards"
+          ],
+          "properties": {
+            "types": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/triple"
+              }
+            },
+            "guards": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/guard"
+              }
+            }
+          }
+        },
+        "question_roles": {
+          "type": "object",
+          "required": [
+            "parameters",
+            "answers",
+            "template_status"
+          ],
+          "properties": {
+            "parameters": {
+              "type": "array"
+            },
+            "answers": {
+              "type": "array"
+            },
+            "template_status": {
+              "const": "reserved"
+            }
+          }
+        }
+      }
+    }
+  }
+}

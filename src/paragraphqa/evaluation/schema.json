@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Formal KGQA evaluation report",
+  "type": "object",
+  "required": ["schema_version", "graph_fingerprint", "dataset", "parameters", "distributions", "metrics"],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "graph_fingerprint": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "dataset": {
+      "type": "object",
+      "required": ["archived_or_supplied_records", "distinct_instances", "duplicate_records", "admissible_instances"],
+      "properties": {
+        "archived_or_supplied_records": {"type": "integer", "minimum": 0},
+        "distinct_instances": {"type": "integer", "minimum": 0},
+        "duplicate_records": {"type": "integer", "minimum": 0},
+        "admissible_instances": {"type": ["integer", "null"], "minimum": 0}
+      }
+    },
+    "parameters": {"type": "object"},
+    "distributions": {
+      "type": "object",
+      "required": ["target", "allocated", "produced", "admissible"],
+      "additionalProperties": {"$ref": "#/$defs/result"}
+    },
+    "metrics": {
+      "type": "object",
+      "minProperties": 28,
+      "maxProperties": 28,
+      "propertyNames": {"pattern": "^M(0[1-9]|1[0-9]|2[0-8])$"},
+      "additionalProperties": {"$ref": "#/$defs/result"}
+    }
+  },
+  "$defs": {
+    "result": {
+      "type": "object",
+      "required": ["status", "value", "denominator", "reason"],
+      "properties": {
+        "status": {"enum": ["exact", "lower_bound", "unknown", "not_applicable", "unsupported", "incompatible", "error"]},
+        "value": {},
+        "denominator": {"type": ["integer", "null"], "minimum": 0},
+        "reason": {"type": ["string", "null"]}
+      },
+      "additionalProperties": false
+    }
+  }
+}

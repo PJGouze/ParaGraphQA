@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:enabling-kgrag:dataset:1.0.0:record",
+  "title": "KGQA dataset record",
+  "type": "object",
+  "required": ["schema_version", "id", "snapshot", "q", "Eq"],
+  "additionalProperties": false,
+  "dependentRequired": {
+    "Ea": ["Ga", "metadata"],
+    "Ga": ["Ea", "metadata"],
+    "metadata": ["Ea", "Ga"]
+  },
+  "properties": {
+    "canonicalization": {"enum": ["paragraphqa-legacy-n3/1", "paragraphqa-experimental-component-c14n/1"]},
+    "schema_version": {"const": "1.0.0"},
+    "id": {"type": "string", "minLength": 1},
+    "snapshot": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "q": {"type": "string", "minLength": 1},
+    "Eq": {"type": "object", "additionalProperties": {"$ref": "#/$defs/term"}},
+    "Ea": {"type": "array", "uniqueItems": true, "items": {
+      "type": "array", "minItems": 1, "items": {"$ref": "#/$defs/term"}
+    }},
+    "Ga": {"$ref": "#/$defs/graph"},
+    "Gq": {"$ref": "#/$defs/graph"},
+    "metadata": {
+      "type": "object",
+      "required": ["instance_id", "formulation_id", "template_id", "template", "answer_columns",
+        "semantic_pattern_id", "directed_topology_id", "undirected_topology_id", "family_id",
+        "reference_sha256", "context_index", "perturbation", "aliases", "sparql", "linguistic",
+        "completeness", "answerability"],
+      "properties": {
+        "linguistic": {"type": "object", "required": ["status", "human_validated"],
+          "properties": {"status": {"const": "automatically_accepted"}, "human_validated": {"const": false}}},
+        "answerability": {"enum": ["positive", "verified_negative"]},
+        "answer_columns": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}},
+        "reference_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      }
+    }
+  },
+  "$defs": {
+    "term": {
+      "type": "object",
+      "required": ["kind", "value"],
+      "additionalProperties": false,
+      "not": {"required": ["datatype", "language"]},
+      "properties": {
+        "kind": {"enum": ["iri", "literal", "bnode"]},
+        "value": {"type": "string"},
+        "datatype": {"type": "string", "minLength": 1},
+        "language": {"type": "string", "minLength": 1}
+      },
+      "if": {"properties": {"kind": {"enum": ["iri", "bnode"]}}},
+      "then": {"properties": {"value": {"minLength": 1}, "datatype": false, "language": false}}
+    },
+    "graph": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "array", "minItems": 3, "items": false,
+        "prefixItems": [
+          {"allOf": [{"$ref": "#/$defs/term"}, {"properties": {"kind": {"enum": ["iri", "bnode"]}}}]},
+          {"allOf": [{"$ref": "#/$defs/term"}, {"properties": {"kind": {"const": "iri"}}}]},
+          {"$ref": "#/$defs/term"}
+        ]
+      }
+    }
+  }
+}

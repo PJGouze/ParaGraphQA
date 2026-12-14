@@ -1,0 +1,170 @@
+{
+  "designs": {
+    "balanced": {
+      "arity_counts": {
+        "1": 1,
+        "2": 1
+      },
+      "context_counts": [
+        {
+          "deficit": 0,
+          "effective": 2,
+          "records": 1,
+          "requested": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3,
+          "records": 1,
+          "requested": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3,
+          "records": 2,
+          "requested": 3
+        },
+        {
+          "deficit": 5,
+          "effective": 5,
+          "records": 2,
+          "requested": 10
+        }
+      ],
+      "context_records": 6,
+      "formulations": 2,
+      "jsonl_sha256": {
+        "evaluation.jsonl": "32b2620f6e2a30945a6b04a8f56f7985550ca8446325aa82c1ad829f69094c92",
+        "supervision.jsonl": "f2195245014623a3bf8c5eec272ecc369025d552531493f15ed8457f3c01c411"
+      },
+      "references": 2,
+      "status": "exact"
+    },
+    "balanced-reused": {
+      "arity_counts": {
+        "1": 1,
+        "2": 1
+      },
+      "context_counts": [
+        {
+          "deficit": 0,
+          "effective": 2,
+          "records": 1,
+          "requested": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3,
+          "records": 1,
+          "requested": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3,
+          "records": 2,
+          "requested": 3
+        },
+        {
+          "deficit": 5,
+          "effective": 5,
+          "records": 2,
+          "requested": 10
+        }
+      ],
+      "context_records": 6,
+      "formulations": 2,
+      "jsonl_sha256": {
+        "evaluation.jsonl": "32b2620f6e2a30945a6b04a8f56f7985550ca8446325aa82c1ad829f69094c92",
+        "supervision.jsonl": "f2195245014623a3bf8c5eec272ecc369025d552531493f15ed8457f3c01c411"
+      },
+      "references": 2,
+      "status": "exact"
+    },
+    "binary-only": {
+      "arity_counts": {
+        "2": 2
+      },
+      "context_counts": [
+        {
+          "deficit": 0,
+          "effective": 2,
+          "records": 1,
+          "requested": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3,
+          "records": 1,
+          "requested": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3,
+          "records": 2,
+          "requested": 3
+        },
+        {
+          "deficit": 5,
+          "effective": 5,
+          "records": 2,
+          "requested": 10
+        }
+      ],
+      "context_records": 6,
+      "formulations": 2,
+      "jsonl_sha256": {
+        "evaluation.jsonl": "6ca269c5999e8da1878176fcec27c63d805fecf91897aa860890190077d907d0",
+        "supervision.jsonl": "a030495ef9986b73e8e56cb1d592b59a33350dee40a7fbd958189258ab2d9921"
+      },
+      "references": 2,
+      "status": "exact"
+    },
+    "infeasible": {
+      "exported_references": 0,
+      "requested": 100,
+      "status": "infeasible"
+    }
+  },
+  "exploration": {
+    "canonical": 15,
+    "canonical_duplicates": 0,
+    "compatible": 15,
+    "duplicates": 0,
+    "eligible": 15,
+    "examined": 15,
+    "invalid": 0,
+    "selected": 15,
+    "theoretical": 15
+  },
+  "graph_triples": 5,
+  "patterns": 12,
+  "scores": {
+    "correct_empty": {
+      "answer_exact": true,
+      "semantic_sufficiency": false,
+      "supported_tuple_recall": 0.0,
+      "triple_recall": 0.0
+    },
+    "correct_full": {
+      "answer_exact": true,
+      "semantic_sufficiency": true,
+      "supported_tuple_recall": 1.0,
+      "triple_recall": 1.0
+    },
+    "correct_partial": {
+      "answer_exact": true,
+      "semantic_sufficiency": false,
+      "supported_tuple_recall": 0.5,
+      "triple_recall": 0.5
+    },
+    "wrong_full": {
+      "answer_exact": false,
+      "semantic_sufficiency": true,
+      "supported_tuple_recall": 1.0,
+      "triple_recall": 1.0
+    }
+  },
+  "verification": {
+    "verified_positive": 18
+  }
+}

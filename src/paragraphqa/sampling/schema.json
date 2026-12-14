@@ -1,0 +1,391 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Enabling-KGRAG generation plan",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "engine_version": {
+      "type": "string"
+    },
+    "selection": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "0.2.0"
+        },
+        "graph_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "catalogue_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "engine_version": {
+          "type": "string"
+        },
+        "pattern_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^str-[a-f0-9]+$"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "schema_version",
+        "graph_sha256",
+        "catalogue_sha256",
+        "engine_version",
+        "pattern_ids"
+      ],
+      "additionalProperties": false
+    },
+    "configuration": {
+      "type": "object",
+      "properties": {
+        "target": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "strategy": {
+          "enum": [
+            "uniform",
+            "family-balanced",
+            "catalogue-proportional",
+            "support",
+            "custom"
+          ]
+        },
+        "stratum": {
+          "enum": [
+            "family",
+            "topology",
+            "arcs",
+            "variables",
+            "predicates",
+            "classes",
+            "constraints",
+            "loops",
+            "parallel",
+            "directed_cycle",
+            "undirected_cycle"
+          ]
+        },
+        "seed": {
+          "type": "integer"
+        },
+        "support_measure": {
+          "anyOf": [
+            {
+              "enum": [
+                "distinct_bindings",
+                "distinct_centers",
+                "distinct_proofs"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unavailable": {
+          "enum": [
+            "error",
+            "exclude"
+          ]
+        },
+        "family_weights": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "pattern_weights": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "validation_budget": {
+          "type": "object",
+          "properties": {
+            "bindings": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "states": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "seconds": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "bindings",
+            "states",
+            "seconds"
+          ],
+          "additionalProperties": false
+        },
+        "sampling_budget": {
+          "type": "object",
+          "properties": {
+            "bindings": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "states": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "seconds": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "bindings",
+            "states",
+            "seconds"
+          ],
+          "additionalProperties": false
+        },
+        "sample_size": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "target",
+        "strategy",
+        "stratum",
+        "seed",
+        "support_measure",
+        "unavailable",
+        "family_weights",
+        "pattern_weights",
+        "validation_budget",
+        "sampling_budget",
+        "sample_size"
+      ],
+      "additionalProperties": false
+    },
+    "support_observations": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "measure": {
+            "enum": [
+              "distinct_bindings",
+              "distinct_centers",
+              "distinct_proofs"
+            ]
+          },
+          "status": {
+            "enum": [
+              "exact",
+              "partial",
+              "unknown",
+              "error"
+            ]
+          },
+          "count": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "root_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "measure",
+          "status",
+          "count"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "support_excluded": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^str-[a-f0-9]+$"
+      },
+      "uniqueItems": true
+    },
+    "normalized_weights": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+      }
+    },
+    "quotas": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "distributions": {
+      "type": "object",
+      "required": [
+        "family",
+        "arcs"
+      ],
+      "propertyNames": {
+        "enum": [
+          "family",
+          "topology",
+          "arcs",
+          "variables",
+          "predicates",
+          "classes",
+          "constraints",
+          "loops",
+          "parallel",
+          "directed_cycle",
+          "undirected_cycle"
+        ]
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "object",
+          "properties": {
+            "catalogue": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "selected": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "target_share": {
+              "type": "string",
+              "pattern": "^(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+            },
+            "allocated": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "generated": {
+              "const": 0
+            }
+          },
+          "required": [
+            "catalogue",
+            "selected",
+            "target_share",
+            "allocated",
+            "generated"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "templates": {
+      "type": "array",
+      "maxItems": 0
+    },
+    "truncation": {
+      "type": "object",
+      "properties": {
+        "sampling_performed": {
+          "const": false
+        }
+      },
+      "required": [
+        "sampling_performed"
+      ],
+      "additionalProperties": false
+    },
+    "feasibility": {
+      "type": "object",
+      "properties": {
+        "target": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "allocated": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "status": {
+          "const": "unknown"
+        },
+        "known_capacity": {
+          "type": "null"
+        },
+        "capacity_lower_bound": {
+          "type": "null"
+        },
+        "feasible_quota": {
+          "type": "null"
+        },
+        "unfulfilled_quota": {
+          "type": "null"
+        },
+        "generated": {
+          "const": 0
+        }
+      },
+      "required": [
+        "target",
+        "allocated",
+        "status",
+        "known_capacity",
+        "capacity_lower_bound",
+        "feasible_quota",
+        "unfulfilled_quota",
+        "generated"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "engine_version",
+    "selection",
+    "configuration",
+    "support_observations",
+    "support_excluded",
+    "normalized_weights",
+    "quotas",
+    "distributions",
+    "templates",
+    "truncation",
+    "feasibility"
+  ],
+  "additionalProperties": false
+}

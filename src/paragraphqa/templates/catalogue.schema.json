@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://enabling-kgrag.invalid/schemas/template-catalogue.json",
+  "title": "Enabling-KGRAG template catalogue 0.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "graph_sha256", "pattern_catalogue_sha256", "configuration",
+               "statistics", "truncation", "sources", "templates"],
+  "properties": {
+    "canonicalization": {"enum": ["paragraphqa-legacy-n3/1", "paragraphqa-experimental-component-c14n/1"]},
+    "schema_version": {"enum": ["0.1.0", "0.2.0"]},
+    "graph_sha256": {"$ref": "#/$defs/sha"},
+    "pattern_catalogue_sha256": {"$ref": "#/$defs/sha"},
+    "configuration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["policy", "include_global", "max_patterns", "max_assignments", "max_per_pattern",
+                   "max_parameters", "max_templates", "weights"],
+      "properties": {
+        "multivariable": {"const": true},
+        "witness_types": {"const": true},
+        "policy": {"enum": ["exhaustive_bounded", "anchored", "ranked"]},
+        "include_global": {"type": "boolean"},
+        "max_patterns": {"$ref": "#/$defs/positive"},
+        "max_assignments": {"$ref": "#/$defs/positive"},
+        "max_per_pattern": {"$ref": "#/$defs/positive"},
+        "max_parameters": {"type": "integer", "minimum": 0},
+        "max_templates": {"$ref": "#/$defs/positive"},
+        "weights": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}}
+      }
+    },
+    "statistics": {"type": "object", "required": ["theoretical", "eligible", "examined", "canonical", "selected"]},
+    "truncation": {
+      "type": "object",
+      "required": ["motif_limit", "assignment_limit", "unexamined_eligible", "per_pattern_limit", "catalogue_limit"],
+      "properties": {
+        "motif_limit": {"type": "boolean"},
+        "assignment_limit": {"type": "boolean"},
+        "unexamined_eligible": {"type": "integer", "minimum": 0},
+        "per_pattern_limit": {"type": "integer", "minimum": 0},
+        "catalogue_limit": {"type": "integer", "minimum": 0}
+      }
+    },
+    "sources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["identifiers", "family", "profiles", "provenance", "statistics", "error", "decisions"]
+      }
+    },
+    "templates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["template", "source", "portability", "ranking", "routes"],
+        "properties": {
+          "template": {"$ref": "schema.json"},
+          "source": {"type": "string"},
+          "portability": {"type": "object"},
+          "ranking": {"type": ["object", "null"]},
+          "routes": {
+            "type": "array", "minItems": 1,
+            "items": {"type": "object", "required": ["source", "parameters", "existentials", "multiplicity"],
+                      "oneOf": [{"required": ["answer"]}, {"required": ["answer_variables"]}]}
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "positive": {"type": "integer", "minimum": 1}
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Enabling-KGRAG RDF template instance 0.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "instance_id", "template_id", "structural_pattern_id", "semantic_pattern_id",
+               "graph_fingerprint", "parameters", "answers", "answer_cardinality",
+               "answer_rows_before_deduplication", "evidence_by_answer", "evidence_binding_count",
+               "distinct_evidence_count", "proof_size_histogram", "proof_union_triple_count",
+               "evidence_bindings_exported", "answer_query", "evidence_query", "validation_status",
+               "compilation_status", "error", "portability_status", "completeness_status", "provenance"],
+  "properties": {
+    "topology_identity_version": {"enum": ["1", "2"]},
+    "family_id": {"pattern": "^family-v1-", "type": "string"},
+    "directed_topology_id": {"pattern": "^dtop-v[12]-[0-9a-f]{24}$", "type": "string"},
+    "undirected_topology_id": {"pattern": "^utop-v[12]-[0-9a-f]{24}$", "type": "string"},
+    "schema_version": {"enum": ["0.1.0", "0.2.0"]},
+    "instance_id": {"type": "string", "pattern": "^inst-[0-9a-f]{24}$"},
+    "template_id": {"type": "string", "pattern": "^tpl-(v2-)?[0-9a-f]{24}$"},
+    "structural_pattern_id": {"type": "string", "pattern": "^str-[0-9a-f]{24}$"},
+    "semantic_pattern_id": {"type": "string", "pattern": "^sem-[0-9a-f]{24}$"},
+    "graph_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "parameters": {"$ref": "#/$defs/binding"},
+    "answer_variable": {"$ref": "#/$defs/variable"},
+    "answer_variables": {"type": "array", "uniqueItems": true, "minItems": 2, "items": {"$ref": "#/$defs/variable"}},
+    "answers": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/answer"}},
+    "answer_cardinality": {"$ref": "#/$defs/count"},
+    "answer_rows_before_deduplication": {"$ref": "#/$defs/count"},
+    "evidence_by_answer": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["answer", "bindings", "proofs", "binding_count", "distinct_proof_count"],
+        "properties": {
+          "answer": {"$ref": "#/$defs/answer"},
+          "binding_count": {"$ref": "#/$defs/count"},
+          "distinct_proof_count": {"$ref": "#/$defs/count"},
+          "proofs": {"type": "array", "items": {"type": "array", "items": {"$ref": "#/$defs/triple"}}},
+          "bindings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["values", "proof_index"],
+              "additionalProperties": false,
+              "properties": {"values": {"$ref": "#/$defs/binding"}, "proof_index": {"$ref": "#/$defs/count"}}
+            }
+          }
+        }
+      }
+    },
+    "evidence_binding_count": {"$ref": "#/$defs/count"},
+    "distinct_evidence_count": {"$ref": "#/$defs/count"},
+    "proof_union_triple_count": {"$ref": "#/$defs/count"},
+    "proof_size_histogram": {"type": "object", "propertyNames": {"pattern": "^[0-9]+$"},
+                             "additionalProperties": {"$ref": "#/$defs/count"}},
+    "evidence_bindings_exported": {"$ref": "#/$defs/count"},
+    "answer_query": {"type": ["string", "null"]},
+    "evidence_query": {"type": ["string", "null"]},
+    "validation_status": {"enum": ["verified", "verified_internal", "no_solution", "unknown", "error"]},
+    "compilation_status": {"enum": ["supported", "internal_only_guards", "unsupported_parameters", "unsupported_rdf_serialization"]},
+    "error": {"type": ["string", "null"]},
+    "portability_status": {
+      "type": "object",
+      "required": ["parameters", "parameters_portable", "has_portable_answer",
+                   "has_nonportable_answer", "answers", "profile", "reason"],
+      "properties": {
+        "parameters": {"type": "object", "additionalProperties": {"$ref": "#/$defs/term_status"}},
+        "parameters_portable": {"type": "boolean"},
+        "has_portable_answer": {"type": ["boolean", "null"]},
+        "has_nonportable_answer": {"type": ["boolean", "null"]},
+        "answers": {"type": "array", "items": {
+          "oneOf": [
+            {"type": "object", "required": ["term", "status"],
+             "properties": {"term": {"$ref": "#/$defs/term"}, "status": {"$ref": "#/$defs/term_status"}}},
+            {"type": "object", "required": ["tuple", "column_statuses"],
+             "properties": {"tuple": {"$ref": "#/$defs/answer_tuple"},
+                            "column_statuses": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/term_status"}}}}
+          ]
+        }},
+        "profile": {"enum": ["eligible", "ineligible", "unknown"]},
+        "reason": {"type": "string"}
+      }
+    },
+    "completeness_status": {
+      "type": "object",
+      "required": ["answers", "evidence_search", "evidence_export", "sparql_replay", "stop_reason"],
+      "properties": {
+        "parameter_discovery": {"$ref": "#/$defs/status"},
+        "answers": {"$ref": "#/$defs/status"},
+        "evidence_search": {"$ref": "#/$defs/status"},
+        "evidence_export": {"$ref": "#/$defs/status"},
+        "sparql_replay": {"$ref": "#/$defs/status"},
+        "stop_reason": {"type": ["string", "null"]}
+      }
+    },
+    "provenance": {"type": "object", "required": ["template", "parameter_origin"]}
+  },
+  "if": {"properties": {"schema_version": {"const": "0.1.0"}}},
+  "then": {
+    "required": ["answer_variable"],
+    "properties": {"answer_variables": false, "answers": {"items": {"$ref": "#/$defs/term"}},
+                   "evidence_by_answer": {"items": {"properties": {"answer": {"$ref": "#/$defs/term"}}}}}
+  },
+  "else": {
+    "required": ["answer_variables", "topology_identity_version", "family_id", "directed_topology_id", "undirected_topology_id"],
+    "properties": {"answer_variable": false, "answers": {"items": {"$ref": "#/$defs/answer_tuple"}},
+                   "evidence_by_answer": {"items": {"properties": {"answer": {"$ref": "#/$defs/answer_tuple"}}}}}
+  },
+  "$defs": {
+    "answer": {"oneOf": [{"$ref": "#/$defs/term"}, {"$ref": "#/$defs/answer_tuple"}]},
+    "answer_tuple": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/term"}},
+    "count": {"type": "integer", "minimum": 0},
+    "status": {"enum": ["exact", "lower_bound", "unknown", "unsupported", "error"]},
+    "term_status": {"enum": ["portable", "graph_local_bnode", "unsupported_rdf_serialization"]},
+    "variable": {"type": "string", "pattern": "^[A-Za-z_][A-Za-z_0-9]*$"},
+    "binding": {"type": "object", "propertyNames": {"$ref": "#/$defs/variable"},
+                "additionalProperties": {"$ref": "#/$defs/term"}},
+    "term": {
+      "type": "object", "additionalProperties": false, "required": ["kind", "value"],
+      "properties": {
+        "kind": {"enum": ["iri", "literal", "bnode"]},
+        "value": {"type": "string"},
+        "datatype": {"type": "string"},
+        "language": {"type": "string"}
+      },
+      "allOf": [
+        {"not": {"required": ["datatype", "language"]}},
+        {"if": {"properties": {"kind": {"enum": ["iri", "bnode"]}}},
+         "then": {"not": {"anyOf": [{"required": ["datatype"]}, {"required": ["language"]}]}}}
+      ]
+    },
+    "triple": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"$ref": "#/$defs/term"}}
+  }
+}

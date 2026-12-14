@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'">
+<title>Interactive RDF graph</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f8f6;color:#1d3430;font:14px system-ui,sans-serif}
+#bar{height:45px;display:flex;align-items:center;gap:.55rem;padding:7px 12px;background:#fff;border-bottom:1px solid #d7e7e1}
+button{background:#fff;color:#173e36;border:1px solid #bdcec7;border-radius:5px;padding:5px 9px;cursor:pointer}
+button:focus-visible{outline:2px solid #26685d}#network{height:335px}
+#detail{margin:0;border-top:1px solid #d7e7e1;padding:8px 12px;background:white;min-height:43px;max-height:90px;overflow:auto;overflow-wrap:anywhere;white-space:pre-wrap}
+</style>
+</head>
+<body>
+<div id="bar"><button id="fit">Fit graph</button><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><span>Drag to pan · Select a node or edge</span></div>
+<div id="network" aria-label="Interactive directed graph"></div>
+<pre id="detail" aria-live="polite">Select an element to see its exact RDF data.</pre>
+<script id="motif-data" type="application/json"><!-- ELEMENTS --></script>
+<script>/* CYTOSCAPE */</script>
+<script>
+const graph = cytoscape({
+  container: document.getElementById('network'),
+  elements: JSON.parse(document.getElementById('motif-data').textContent),
+  minZoom: .2, maxZoom: 3,
+  layout: {name:'circle', padding:48, avoidOverlap:true},
+  style: [
+    {selector:'node',style:{label:'data(label)',color:'#24433c','text-valign':'bottom','text-margin-y':7,'font-size':12,'text-background-color':'#f3f8f6','text-background-opacity':.9,
+      'background-color':'#dceee7','border-color':'#357765','border-width':2,width:28,height:28}},
+    {selector:'node[kind = "iri"]',style:{shape:'round-rectangle','background-color':'#d5e9f6','border-color':'#366085'}},
+    {selector:'node[kind = "literal"]',style:{shape:'rectangle','background-color':'#fff0ce','border-color':'#96642b'}},
+    {selector:'node[kind = "bnode"]',style:{shape:'diamond','background-color':'#f2e7f5','border-color':'#775984'}},
+    {selector:'node[?shared]',style:{'border-width':4}},
+    {selector:'edge',style:{label:'data(label)','curve-style':'bezier','target-arrow-shape':'triangle','target-arrow-color':'#507e72','line-color':'#507e72',
+      width:1.6,'font-size':11,color:'#1d4036','text-background-color':'#f3f8f6','text-background-opacity':1,'text-background-padding':2,'text-rotation':'autorotate'}},
+    {selector:'edge[kind = "type"]',style:{'line-style':'dashed','target-arrow-shape':'vee'}},
+    {selector:':selected',style:{'overlay-color':'#78b6a2','overlay-opacity':.25}}
+  ]
+});
+document.getElementById('fit').onclick = () => graph.fit(undefined,36);
+document.getElementById('plus').onclick = () => graph.zoom({level:graph.zoom()*1.25,renderedPosition:{x:graph.width()/2,y:graph.height()/2}});
+document.getElementById('minus').onclick = () => graph.zoom({level:graph.zoom()/1.25,renderedPosition:{x:graph.width()/2,y:graph.height()/2}});
+graph.on('tap','node, edge', event => {
+   const item = event.target.data();
+   document.getElementById('detail').textContent = JSON.stringify(item.detail || item, null, 2);
+});
+// A readiness marker allows browser-level checks without any network instrumentation in the renderer.
+document.getElementById('network').dataset.ready = 'true';
+</script>
+</body>
+</html>

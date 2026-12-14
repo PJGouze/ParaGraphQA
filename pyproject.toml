@@ -1,0 +1,42 @@
+[project]
+name = "paragraphqa"
+version = "0.1.9"
+description = "A Framework for Parameterized Generation of Explainable KGQA Datasets"
+readme = "README.md"
+authors = [{name = "Pierre-Jean Gouze"}]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "src/paragraphqa/explorer/assets/CYTOSCAPE-LICENSE.txt"]
+requires-python = "==3.12.3"
+dependencies = [
+    "rdflib==7.6.0",
+    "pyparsing==3.3.3",
+]
+
+[project.optional-dependencies]
+explorer = ["streamlit==1.67.0", "jsonschema==4.26.0"]
+
+[project.scripts]
+paragraphqa = "paragraphqa.cli:main"
+
+[tool.poetry]
+include = [{path = "REPRODUCIBILITY.md", format = "sdist"}, {path = "tests", format = "sdist"}, {path = "docs", format = "sdist"}, {path = "CITATION.cff", format = "sdist"}, {path = "codemeta.json", format = "sdist"}, {path = "CHANGELOG.md", format = "sdist"}]
+packages = [{include = "paragraphqa", from = "src"}]
+
+[build-system]
+requires = ["poetry-core==2.5.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.group.inference-locale]
+optional = true
+
+[tool.poetry.group.inference-locale.dependencies]
+torch = "==2.15.0"
+transformers = "==4.51.3"
+pyyaml = "==6.0.3"
+
+[tool.poetry.group.explorer]
+optional = true
+
+[tool.poetry.group.explorer.dependencies]
+streamlit = "==1.67.0"
+jsonschema = "==4.26.0"

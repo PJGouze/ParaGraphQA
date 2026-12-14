@@ -1,0 +1,55 @@
+configuration,kind,quota,requested_min,requested_max,selected,exported,absolute_error
+Chain-oriented unary,marginal,chain,71,71,71,71,0
+Chain-oriented unary,marginal,cycle_or_triangle,0,0,0,0,0
+Chain-oriented unary,marginal,direct,19,19,19,19,0
+Chain-oriented unary,marginal,multi,0,0,0,0,0
+Chain-oriented unary,marginal,star,10,10,10,10,0
+Chain-oriented unary,marginal,tree,0,0,0,0,0
+Chain-oriented unary,marginal,unary,100,100,100,100,0
+Chain-oriented unary,marginal,total,100,100,100,100,0
+Chain-oriented unary,joint,direct|unary,19,19,19,19,0
+Chain-oriented unary,joint,direct|multi,0,0,0,0,0
+Chain-oriented unary,joint,chain|unary,71,71,71,71,0
+Chain-oriented unary,joint,chain|multi,0,0,0,0,0
+Chain-oriented unary,joint,star|unary,10,10,10,10,0
+Chain-oriented unary,joint,star|multi,0,0,0,0,0
+Chain-oriented unary,joint,tree|unary,0,0,0,0,0
+Chain-oriented unary,joint,tree|multi,0,0,0,0,0
+Chain-oriented unary,joint,cycle_or_triangle|unary,0,0,0,0,0
+Chain-oriented unary,joint,cycle_or_triangle|multi,0,0,0,0,0
+Relational,marginal,chain,20,20,20,20,0
+Relational,marginal,cycle_or_triangle,20,20,20,20,0
+Relational,marginal,direct,0,0,0,0,0
+Relational,marginal,multi,60,60,60,60,0
+Relational,marginal,star,30,30,30,30,0
+Relational,marginal,tree,30,30,30,30,0
+Relational,marginal,unary,40,40,40,40,0
+Relational,marginal,total,100,100,100,100,0
+Relational,joint,direct|unary,0,0,0,0,0
+Relational,joint,direct|multi,0,0,0,0,0
+Relational,joint,chain|unary,0,20,0,0,0
+Relational,joint,chain|multi,0,20,20,20,0
+Relational,joint,star|unary,0,30,10,10,0
+Relational,joint,star|multi,0,30,20,20,0
+Relational,joint,tree|unary,0,30,30,30,0
+Relational,joint,tree|multi,0,30,0,0,0
+Relational,joint,cycle_or_triangle|unary,0,20,0,0,0
+Relational,joint,cycle_or_triangle|multi,0,20,20,20,0
+Balanced,marginal,chain,20,20,20,20,0
+Balanced,marginal,cycle_or_triangle,20,20,20,20,0
+Balanced,marginal,direct,20,20,20,20,0
+Balanced,marginal,multi,40,40,40,40,0
+Balanced,marginal,star,20,20,20,20,0
+Balanced,marginal,tree,20,20,20,20,0
+Balanced,marginal,unary,60,60,60,60,0
+Balanced,marginal,total,100,100,100,100,0
+Balanced,joint,direct|unary,0,20,15,15,0
+Balanced,joint,direct|multi,0,20,5,5,0
+Balanced,joint,chain|unary,0,20,5,5,0
+Balanced,joint,chain|multi,0,20,15,15,0
+Balanced,joint,star|unary,0,20,20,20,0
+Balanced,joint,star|multi,0,20,0,0,0
+Balanced,joint,tree|unary,0,20,20,20,0
+Balanced,joint,tree|multi,0,20,0,0,0
+Balanced,joint,cycle_or_triangle|unary,0,20,0,0,0
+Balanced,joint,cycle_or_triangle|multi,0,20,20,20,0

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Canonical question verbalisation result",
+  "type": "object",
+  "required": ["schema_version", "instance_id", "template_id", "graph_fingerprint", "status", "reason", "question", "formal_description", "frame", "lexical_trace", "realisation", "linguistic_validation"],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "instance_id": {"type": "string"},
+    "template_id": {"type": "string"},
+    "graph_fingerprint": {"type": "string"},
+    "status": {"enum": ["generated", "ambiguous", "insufficient_lexicalisation", "unsupported", "error"]},
+    "reason": {"type": ["string", "null"]},
+    "question": {"type": ["string", "null"]},
+    "formal_description": {"type": ["string", "null"]},
+    "frame": {
+      "type": ["object", "null"],
+      "required": ["answer_variable", "parameters", "existential_variables", "obligations"],
+      "properties": {
+        "answer_variable": {"type": "string"},
+        "parameters": {"type": "object"},
+        "existential_variables": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "obligations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "kind", "scope", "contract_path"],
+            "properties": {
+              "kind": {"enum": ["answer", "parameter", "relation", "type", "guard", "coreference"]},
+              "scope": {"enum": ["semantic", "rdf_representation"]}
+            }
+          }
+        }
+      }
+    },
+    "lexical_trace": {"type": "array"},
+    "realisation": {"type": "object", "additionalProperties": {"type": "string"}},
+    "linguistic_validation": {"const": "not_evaluated"}
+  },
+  "if": {"properties": {"status": {"const": "generated"}}},
+  "then": {"properties": {"question": {"type": "string", "pattern": "\\?$"}, "reason": {"type": "null"}, "frame": {"type": "object"}}},
+  "else": {"properties": {"question": {"type": "null"}, "reason": {"type": "string"}}}
+}

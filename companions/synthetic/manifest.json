@@ -1,0 +1,18 @@
+{
+  "companion": "synthetic",
+  "file_count": 11,
+  "redistribution_authorized": false,
+  "sha256": {
+    "TUTORIAL.md": "3261b0f2bff4377831040d8475907c3548a14a190ca6536363abd20b55944767",
+    "demonstrator/binary-only.json": "37400b7d7786a50fd2a0e09a003b85d18596770064b6a0ae077fa4e6357f774c",
+    "demonstrator/expected-summary.json": "61b52712a95732b199c5497bcbffc9e2fc55d3a82f6bb25cc50f9de25d72cbe9",
+    "demonstrator/infeasible.json": "4dcebcf51019241f8a7d32926508d11eff8344084278927e462a077bcccff248",
+    "demonstrator/preloaded.py": "932b0912cb0b017435f50c53a497f50ad7d94b7676cfebdde7a4ec5412fc95d7",
+    "demonstrator/resume-contexts.json": "e7b6d9bec40d61112025d0f4f65222007b85550a6f6e9dc20eab696b95406767",
+    "demonstrator/resume-language.json": "641252eb4a0b299961005ba5b7474f03a769f9336564907d5e830e73b6975649",
+    "demonstrator/resume-request.json": "c19282fceaab30710497d46208787b2cc1869997bc3336a579eebce12d3aec9b",
+    "demonstrator/run.py": "d9e06d7a66b37ea1008a5e8cff14ce836b106cfda894fa93bc4fb7ca83cfcfd1",
+    "demonstrator/stratified.py": "449e4616a5f2d143b5f5cb4fb8818df3bb4153fd716af688221a8ba97462e5c7",
+    "demonstrator/toy.ttl": "2c644c98d0fd864b53ffdb2398cfec1b671958ecfc5b238b43ab962b4af819ec"
+  }
+}

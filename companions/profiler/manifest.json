@@ -1,0 +1,20 @@
+{
+  "companion": "profiler",
+  "file_count": 13,
+  "redistribution_authorized": false,
+  "sha256": {
+    "DATASET-PROFILING-PROTOCOL.md": "695a66e82e7f8d9a02842212c2d1b0716935e8d740d7d2edbf6eb50ec6d6f172",
+    "README.md": "bd68383f00df222c6f81a50c7a3646bbc1b5546be68435000211538c43f3b3f1",
+    "fixtures/complete.json": "9cf92ef22b20e9132245254145a7643d20091e8ffaaa3d6947050305b049ce09",
+    "fixtures/conditional.json": "3b0f1ca7eec7ee8ead62ce3fa5e56b25996bf7e7b503e6031003c14d720a04b3",
+    "fixtures/limits.json": "435c668831d66a391dc3182a516d47004e0a316334f811fff83f0c2c87be0457",
+    "normalization.json": "ccfa6fdcb92aac912b2f1b26565a6a5d6fdc4a44aae8af31410e3044756df293",
+    "plot_radar.py": "ee81ed19fc7581b258a86991b5cb8c16a17657443017d57c09cde0ed90f98e11",
+    "preloaded.py": "932b0912cb0b017435f50c53a497f50ad7d94b7676cfebdde7a4ec5412fc95d7",
+    "profiler.py": "2932ade2a882254de1323f91508139daaee7ca6303fe1a0ee3bfadd9f071506c",
+    "result.schema.json": "2a9cc4e28ba3b0851e625c49cce45b630cc105498609c19699b0b114ff985cda",
+    "run-profile.sh": "0c17796ecefed20a6c08497adf966a72fc2f345827c9bae91675a86a473bd40b",
+    "synthetic-comparison.json": "671f1ee182ac76d0cffe8d09e53632f3f4c30b5f9adc0d4d50f62af7c1993769",
+    "test_plot_radar.py": "8f3e15b039fff62688d525bad2b55f0dc4d37658c901b304b3830137317c6c67"
+  }
+}

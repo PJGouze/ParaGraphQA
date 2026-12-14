@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite ParaGraphQA software version 0.1.9 using the metadata below. The reported experiments used version 0.1.8."
+title: "ParaGraphQA: A Framework for Parameterized Generation of Explainable KGQA Datasets"
+type: software
+authors:
+  - family-names: "Gouze"
+    given-names: "Pierre-Jean"
+version: "0.1.9"
+license: Apache-2.0

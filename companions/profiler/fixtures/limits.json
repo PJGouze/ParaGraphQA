@@ -1,0 +1,236 @@
+{
+  "schema_version": "1.0.0",
+  "engine_version": "0.1.7",
+  "metrics": {
+    "D01": {
+      "coverage": 1.0,
+      "distribution": {
+        "1": 2,
+        "4": 1
+      },
+      "eligible": 3,
+      "measured": 3,
+      "value": 2.0
+    },
+    "D02": {
+      "coverage": 1.0,
+      "distribution": {
+        "sem-0b8820d0cd6031c04c93c471": 1,
+        "sem-2df4b7ef0edea8d6daeac89c": 1,
+        "sem-96189e1149fadcbf469eb440": 1
+      },
+      "eligible": 3,
+      "measured": 3,
+      "value": 2.9999999999999996
+    },
+    "D03": {
+      "coverage": 1.0,
+      "distribution": {
+        "dtop-v2-710a69501a5dd70d37e89088": 2,
+        "dtop-v2-c1d1aa870b1a52ccfabeafcb": 1
+      },
+      "eligible": 3,
+      "measured": 3,
+      "value": 1.8898815748423097
+    },
+    "D04": {
+      "coverage": 1.0,
+      "distribution": {
+        "2": 2,
+        "4": 1
+      },
+      "eligible": 3,
+      "measured": 3,
+      "value": 2.6666666666666665
+    },
+    "D05": {
+      "coverage": 1.0,
+      "distribution": {
+        "1": 1,
+        "2": 2
+      },
+      "eligible": 3,
+      "measured": 3,
+      "value": 1.6666666666666667
+    },
+    "D06": {
+      "coverage": 1.0,
+      "distribution": {
+        "1000000000000000000000000000000": 3
+      },
+      "eligible": 3,
+      "measured": 3,
+      "value": 1000000000000000000000000000000
+    },
+    "D07": {
+      "ambiguous": 0,
+      "candidate_mentions": 18,
+      "coverage": 0,
+      "distribution": {},
+      "eligible": 0,
+      "measured": 0,
+      "unqualified_alias_diagnostic": {
+        "value": null,
+        "eligible": 0,
+        "measured": 0,
+        "ambiguous": 0,
+        "coverage": null
+      },
+      "value": null,
+      "missing_lexical_lineage": 18
+    },
+    "D08": {
+      "value": null,
+      "eligible": 0,
+      "measured": 0,
+      "unknown": 0,
+      "coverage": null,
+      "macro": {
+        "value": null,
+        "bounds": [
+          null,
+          null
+        ],
+        "decided_references": 0,
+        "eligible_references": 0
+      },
+      "micro": {
+        "value": null,
+        "bounds": [
+          null,
+          null
+        ]
+      },
+      "statuses": {}
+    },
+    "D09": {
+      "coverage": 1.0,
+      "eligible": 9,
+      "measured": 9,
+      "references_without_context": 0,
+      "rows_without_context": 0,
+      "statuses": {
+        "measured": 9
+      },
+      "strata": [
+        {
+          "configuration": {
+            "depth": 1,
+            "min_distractor_fraction": 0,
+            "seed": 42,
+            "sizes": [
+              3,
+              30
+            ],
+            "weights": {
+              "join": 1,
+              "neighborhood": 1,
+              "random": 1,
+              "semantic": 1
+            }
+          },
+          "configuration_sha256": "cbbf6952cbaa29c01f1a9e112d58c85bbf63ffca4062bb4d5c0bbe4e0f261009",
+          "coverage": 1.0,
+          "deficits": {
+            "0": 3
+          },
+          "distribution": {
+            "0.0": 2,
+            "0.3333333333333333": 1
+          },
+          "effective_sizes": {
+            "3": 1,
+            "7": 1,
+            "10": 1
+          },
+          "eligible": 3,
+          "index": 0,
+          "key": "48cb7b0d8d2f704127482666fe49ae4717cf333395082bbcd9e0b1f3f683311c",
+          "measured": 3,
+          "mode": "explicit",
+          "requested_size": 3,
+          "statuses": {
+            "measured": 3
+          },
+          "value": 0.1111111111111111
+        },
+        {
+          "configuration": {
+            "depth": 1,
+            "min_distractor_fraction": 0,
+            "seed": 42,
+            "sizes": [
+              3,
+              30
+            ],
+            "weights": {
+              "join": 1,
+              "neighborhood": 1,
+              "random": 1,
+              "semantic": 1
+            }
+          },
+          "configuration_sha256": "cbbf6952cbaa29c01f1a9e112d58c85bbf63ffca4062bb4d5c0bbe4e0f261009",
+          "coverage": 0,
+          "deficits": {},
+          "distribution": {},
+          "effective_sizes": {
+            "0": 3
+          },
+          "eligible": 3,
+          "index": 1,
+          "key": "55ba3e48b78591a6d0cd58e5dd9b4a26603b19fdbfa9eb764f925b7ff584ebf4",
+          "measured": 0,
+          "mode": "explicit",
+          "requested_size": 30,
+          "statuses": {
+            "undefined_empty_context": 3
+          },
+          "value": null
+        },
+        {
+          "configuration": {
+            "depth": 1,
+            "min_distractor_fraction": 0,
+            "seed": 73,
+            "sizes": [
+              3
+            ],
+            "weights": {
+              "join": 1,
+              "neighborhood": 1,
+              "random": 1,
+              "semantic": 1
+            }
+          },
+          "configuration_sha256": "c3cdf64ac3720e850b3a4ca55c5b0e771e4b410de54dc60b93a740ab7f782497",
+          "coverage": 1.0,
+          "deficits": {
+            "0": 3
+          },
+          "distribution": {
+            "0.0": 2,
+            "0.3333333333333333": 1
+          },
+          "effective_sizes": {
+            "3": 1,
+            "7": 1,
+            "10": 1
+          },
+          "eligible": 3,
+          "index": 0,
+          "key": "df3fe72873319d0271257c4f15584e8cd73ecd7448d1c5a3ba9f55cb1f9ffffd",
+          "measured": 3,
+          "mode": "explicit",
+          "requested_size": 3,
+          "statuses": {
+            "measured": 3
+          },
+          "value": 0.1111111111111111
+        }
+      ],
+      "value": null,
+      "variants": 9
+    }
+  }
+}

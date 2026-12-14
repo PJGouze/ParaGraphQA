@@ -1,0 +1,16 @@
+experimental_run,stage,status,wall_seconds,cpu_seconds,process_peak_rss_kib,aggregate_peak_bytes,evidence
+legacy-canonicalization-run,rdfxml_conversion_parse,completed,230.95642281975597,229.766580762,2552492,,verified_imported_receipt
+legacy-canonicalization-run,nt_serialize,completed,35.53139654453844,33.27927553800001,2674084,,verified_imported_receipt
+legacy-canonicalization-run,nt_verify,completed,104.89760891254991,103.95775491499995,2674096,,verified_imported_receipt
+legacy-canonicalization-run,rdf_loading,completed,210.72305378317833,209.84200612200004,7993772,,verified_imported_receipt
+legacy-canonicalization-run,canonicalization,timeout,12904.386706537567,12871.066000181,8848772,,verified_imported_receipt
+component-preflight-run,rdf_loading,completed,244.6299181766808,243.676853106,7978604,,verified_imported_receipt
+component-preflight-run,partition,completed,50.23774972651154,50.110966359,8532640,,verified_imported_receipt
+component-preflight-run,component_canonicalization,completed,42.39612553548068,42.28684044900001,10490324,,verified_imported_receipt
+component-preflight-run,reconstruction,completed,122.5201015425846,122.21558661,14600548,,verified_imported_receipt
+component-preflight-run,fingerprint,completed,100.67260403931141,100.42289158,15095484,,verified_imported_receipt
+component-preflight-run,snapshot_metadata,completed,43.89046276640147,43.77281884000001,15095484,,verified_imported_receipt
+component-preflight-run,matcher_index,completed,13.283958769403398,13.246028068999976,15095484,,verified_imported_receipt
+component-preflight-run,role_index,completed,28.557438304647803,28.48232352299999,15095484,,verified_imported_receipt
+component-preflight-run,native_first_lexicalization,completed,48.68640106823295,48.54161943299994,15095484,,verified_imported_receipt
+bounded-discovery-run,discovery,timeout,300.87,300.67,,21252513792,scientific_owner_confirmation

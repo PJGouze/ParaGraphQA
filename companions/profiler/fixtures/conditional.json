@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.0.0",
+  "engine_version": "0.1.7",
+  "metrics": {
+    "D01": {
+      "coverage": 1.0,
+      "distribution": {
+        "1": 2,
+        "4": 1
+      },
+      "eligible": 3,
+      "measured": 3,
+      "value": 2.0
+    },
+    "D02": {
+      "coverage": 1.0,
+      "distribution": {
+        "sem-0b8820d0cd6031c04c93c471": 1,
+        "sem-2df4b7ef0edea8d6daeac89c": 1,
+        "sem-96189e1149fadcbf469eb440": 1
+      },
+      "eligible": 3,
+      "measured": 3,
+      "value": 2.9999999999999996
+    },
+    "D03": {
+      "coverage": 1.0,
+      "distribution": {
+        "dtop-v2-710a69501a5dd70d37e89088": 2,
+        "dtop-v2-c1d1aa870b1a52ccfabeafcb": 1
+      },
+      "eligible": 3,
+      "measured": 3,
+      "value": 1.8898815748423097
+    },
+    "D04": {
+      "coverage": 1.0,
+      "distribution": {
+        "2": 2,
+        "4": 1
+      },
+      "eligible": 3,
+      "measured": 3,
+      "value": 2.6666666666666665
+    },
+    "D05": {
+      "coverage": 1.0,
+      "distribution": {
+        "1": 1,
+        "2": 2
+      },
+      "eligible": 3,
+      "measured": 3,
+      "value": 1.6666666666666667
+    },
+    "D06": {
+      "coverage": 1.0,
+      "distribution": {
+        "2": 1,
+        "7": 1,
+        "10": 1
+      },
+      "eligible": 3,
+      "measured": 3,
+      "value": 6.333333333333333
+    },
+    "D07": {
+      "ambiguous": 0,
+      "candidate_mentions": 18,
+      "coverage": 1.0,
+      "distribution": {
+        "1": 18
+      },
+      "eligible": 18,
+      "measured": 18,
+      "unqualified_alias_diagnostic": {
+        "ambiguous": 2,
+        "candidate_mentions": 2,
+        "coverage": 1.0,
+        "eligible": 2,
+        "measured": 2,
+        "value": 1.0
+      },
+      "value": 0.0
+    },
+    "D08": {
+      "by_constraint_kind": {
+        "relation": {
+          "candidates": 6,
+          "admissible": 3,
+          "inadmissible": 3,
+          "unchanged": 1,
+          "job_budget": 2
+        },
+        "type": {
+          "candidates": 2,
+          "admissible": 2,
+          "changed": 1,
+          "job_budget": 1
+        },
+        "pattern_guard": {
+          "candidates": 1,
+          "admissible": 1,
+          "job_budget": 1
+        },
+        "additional_guard": {
+          "candidates": 1,
+          "admissible": 1,
+          "job_budget": 1
+        }
+      },
+      "coverage": 0.2857142857142857,
+      "distribution": {
+        "admissible": 7,
+        "candidate_deletions": 10,
+        "changed": 1,
+        "inadmissible": 3,
+        "unchanged": 1,
+        "unknown": 5
+      },
+      "eligible": 7,
+      "macro": {
+        "value": 0.5,
+        "bounds": [
+          0.5,
+          0.9166666666666666
+        ],
+        "decided_references": 2,
+        "eligible_references": 2
+      },
+      "measured": 2,
+      "micro": {
+        "value": 0.5,
+        "bounds": [
+          0.14285714285714285,
+          0.8571428571428571
+        ]
+      },
+      "per_reference_counts": [
+        {
+          "candidate_deletions": 1,
+          "inadmissible": 1,
+          "reference_key": "1847fd637b0f50c8ae986265bbd8d0cba95bbe53fbda9a4d30d5f39f760f52f2",
+          "unknown": 0
+        },
+        {
+          "admissible": 1,
+          "candidate_deletions": 2,
+          "changed": 1,
+          "inadmissible": 1,
+          "reference_key": "c41f11b77acc891e31d2b96cc31f10a295d07c74ca5e95bb5c5be61ca4a0ed3c",
+          "unknown": 0
+        },
+        {
+          "admissible": 6,
+          "candidate_deletions": 7,
+          "changed": 0,
+          "inadmissible": 1,
+          "reference_key": "0394f1707d93c541902e3918375042638b6e489160df7cd2c3ecab77b23aba19",
+          "unchanged": 1,
+          "unknown": 5,
+          "job_budget": 5
+        }
+      ],
+      "references_without_admissible_deletion": 1,
+      "statuses": {
+        "changed": 1,
+        "unchanged": 1,
+        "job_budget": 5
+      },
+      "unknown": 5,
+      "value": 0.5
+    },
+    "D09": {
+      "coverage": 1.0,
+      "eligible": 9,
+      "measured": 9,
+      "references_without_context": 0,
+      "rows_without_context": 0,
+      "statuses": {
+        "measured": 9
+      },
+      "strata": [
+        {
+          "configuration": {
+            "depth": 1,
+            "min_distractor_fraction": 0,
+            "seed": 42,
+            "sizes": [
+              3,
+              30
+            ],
+            "weights": {
+              "join": 1,
+              "neighborhood": 1,
+              "random": 1,
+              "semantic": 1
+            }
+          },
+          "configuration_sha256": "cbbf6952cbaa29c01f1a9e112d58c85bbf63ffca4062bb4d5c0bbe4e0f261009",
+          "coverage": 1.0,
+          "deficits": {
+            "0": 3
+          },
+          "distribution": {
+            "0.0": 2,
+            "0.3333333333333333": 1
+          },
+          "effective_sizes": {
+            "3": 1,
+            "7": 1,
+            "10": 1
+          },
+          "eligible": 3,
+          "index": 0,
+          "key": "48cb7b0d8d2f704127482666fe49ae4717cf333395082bbcd9e0b1f3f683311c",
+          "measured": 3,
+          "mode": "explicit",
+          "requested_size": 3,
+          "statuses": {
+            "measured": 3
+          },
+          "value": 0.1111111111111111
+        },
+        {
+          "configuration": {
+            "depth": 1,
+            "min_distractor_fraction": 0,
+            "seed": 42,
+            "sizes": [
+              3,
+              30
+            ],
+            "weights": {
+              "join": 1,
+              "neighborhood": 1,
+              "random": 1,
+              "semantic": 1
+            }
+          },
+          "configuration_sha256": "cbbf6952cbaa29c01f1a9e112d58c85bbf63ffca4062bb4d5c0bbe4e0f261009",
+          "coverage": 1.0,
+          "deficits": {
+            "5": 3
+          },
+          "distribution": {
+            "0.6": 1,
+            "0.72": 1,
+            "0.92": 1
+          },
+          "effective_sizes": {
+            "25": 3
+          },
+          "eligible": 3,
+          "index": 1,
+          "key": "55ba3e48b78591a6d0cd58e5dd9b4a26603b19fdbfa9eb764f925b7ff584ebf4",
+          "measured": 3,
+          "mode": "explicit",
+          "requested_size": 30,
+          "statuses": {
+            "measured": 3
+          },
+          "value": 0.7466666666666667
+        },
+        {
+          "configuration": {
+            "depth": 1,
+            "min_distractor_fraction": 0,
+            "seed": 73,
+            "sizes": [
+              3
+            ],
+            "weights": {
+              "join": 1,
+              "neighborhood": 1,
+              "random": 1,
+              "semantic": 1
+            }
+          },
+          "configuration_sha256": "c3cdf64ac3720e850b3a4ca55c5b0e771e4b410de54dc60b93a740ab7f782497",
+          "coverage": 1.0,
+          "deficits": {
+            "0": 3
+          },
+          "distribution": {
+            "0.0": 2,
+            "0.3333333333333333": 1
+          },
+          "effective_sizes": {
+            "3": 1,
+            "7": 1,
+            "10": 1
+          },
+          "eligible": 3,
+          "index": 0,
+          "key": "df3fe72873319d0271257c4f15584e8cd73ecd7448d1c5a3ba9f55cb1f9ffffd",
+          "measured": 3,
+          "mode": "explicit",
+          "requested_size": 3,
+          "statuses": {
+            "measured": 3
+          },
+          "value": 0.1111111111111111
+        }
+      ],
+      "value": null,
+      "variants": 9
+    }
+  }
+}

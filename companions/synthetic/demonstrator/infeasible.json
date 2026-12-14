@@ -1,0 +1,27 @@
+{
+  "target": 100,
+  "seed": 42,
+  "solver_states": 100000,
+  "formulations_per_instance": 1,
+  "distributions": [
+    {
+      "name": "columns",
+      "buckets": [
+        {
+          "id": "unary",
+          "where": {
+            "answer_arity": 1
+          },
+          "count": 50
+        },
+        {
+          "id": "binary",
+          "where": {
+            "answer_arity": 2
+          },
+          "count": 50
+        }
+      ]
+    }
+  ]
+}

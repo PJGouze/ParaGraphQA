@@ -1,0 +1,7 @@
+{
+  "sizes": [1, 3, 10],
+  "depth": 2,
+  "weights": {"random": 1, "neighborhood": 2, "semantic": 1, "join": 1},
+  "seed": 42,
+  "min_distractor_fraction": 0.25
+}

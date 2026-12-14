@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://enabling-kgrag.invalid/schemas/reference.json",
+  "title": "Enabling-KGRAG reference instance 0.3.0",
+  "type": "object",
+  "required": ["schema_version", "instance_id", "template_id", "graph_fingerprint", "parameters",
+               "answer_variables", "answers", "answer_graph", "witness_index", "counts",
+               "completeness", "stop_reasons", "verification", "reference_complete", "answerability"],
+  "properties": {
+    "canonicalization": {"enum": ["paragraphqa-legacy-n3/1", "paragraphqa-experimental-component-c14n/1"]},
+    "schema_version": {"const": "0.3.0"},
+    "instance_id": {"type": "string", "pattern": "^inst-[0-9a-f]{24}$"},
+    "template_id": {"type": "string", "pattern": "^tpl-(v2-)?[0-9a-f]{24}$"},
+    "graph_fingerprint": {"$ref": "#/$defs/snapshot"},
+    "parameters": {"$ref": "#/$defs/binding"},
+    "answer_variables": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}},
+    "answers": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/tuple"}},
+    "answer_graph": {
+      "type": "object", "required": ["scope", "exhaustive", "triple_count", "triples"],
+      "additionalProperties": false,
+      "properties": {
+        "scope": {"$ref": "#/$defs/snapshot"},
+        "exhaustive": {"type": "boolean"},
+        "triple_count": {"type": ["integer", "null"], "minimum": 0},
+        "triples": {"type": ["array", "null"], "uniqueItems": true, "items": {"$ref": "#/$defs/triple"}}
+      }
+    },
+    "witness_index": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["answer", "assignments"],
+        "properties": {
+          "answer": {"$ref": "#/$defs/tuple"},
+          "assignments": {"type": "array", "minItems": 1, "items": {
+            "type": "object", "required": ["values", "witness"],
+            "properties": {"values": {"$ref": "#/$defs/binding"},
+                           "witness": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/triple"}}}
+          }}
+        }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "required": ["answer_arity", "answer_tuples", "satisfying_bindings", "distinct_witnesses",
+                   "retained_bindings", "retained_distinct_witnesses"],
+      "additionalProperties": {"type": "integer", "minimum": 0}
+    },
+    "completeness": {
+      "type": "object", "required": ["search", "answers", "answer_graph", "witness_index"],
+      "additionalProperties": {"enum": ["exact", "lower_bound", "unknown"]}
+    },
+    "stop_reasons": {
+      "type": "object", "required": ["search", "answers", "answer_graph", "witness_index"],
+      "additionalProperties": {"type": ["string", "null"]}
+    },
+    "verification": {
+      "type": "object", "required": ["status"],
+      "properties": {"status": {"enum": ["not_run", "incomplete", "verified", "mismatch"]}}
+    },
+    "reference_complete": {"type": "boolean"},
+    "answerability": {"enum": ["positive", "verified_negative", "indeterminate"]},
+    "costs": {"type": "object"},
+    "budget": {"type": "object"},
+    "perturbation": {"type": "object"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"reference_complete": {"const": true}}},
+      "then": {"properties": {
+        "answerability": {"enum": ["positive", "verified_negative"]},
+        "answer_graph": {"properties": {"exhaustive": {"const": true}, "triples": {"type": "array"}}},
+        "verification": {"properties": {"status": {"const": "verified"}}}
+      }},
+      "else": {"properties": {
+        "answerability": {"const": "indeterminate"},
+        "answer_graph": {"properties": {"exhaustive": {"const": false}}}
+      }}
+    },
+    {
+      "if": {"properties": {"answerability": {"const": "verified_negative"}}},
+      "then": {"properties": {"answers": {"maxItems": 0},
+                             "answer_graph": {"properties": {"triple_count": {"const": 0},
+                                                             "triples": {"type": "array", "maxItems": 0}}}}}
+    }
+  ],
+  "$defs": {
+    "snapshot": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "binding": {"type": "object", "additionalProperties": {"$ref": "#/$defs/term"}},
+    "tuple": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/term"}},
+    "triple": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"$ref": "#/$defs/term"}},
+    "term": {
+      "type": "object", "required": ["kind", "value"], "additionalProperties": false,
+      "properties": {
+        "kind": {"enum": ["iri", "bnode", "literal"]}, "value": {"type": "string"},
+        "datatype": {"type": "string"}, "language": {"type": "string"}
+      }
+    }
+  }
+}

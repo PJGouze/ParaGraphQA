@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Enabling-KGRAG question template 0.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "template_id", "structural_pattern_id", "semantic_pattern_id",
+    "pattern", "answer_variables", "parameter_variables", "existential_variables",
+    "effective_constraints", "lexical_annotations", "provenance", "validation_status",
+    "compilation_status", "compatibility"
+  ],
+  "properties": {
+    "topology_identity_version": {"enum": ["1", "2"]},
+    "family_id": {"pattern": "^family-v1-", "type": "string"},
+    "directed_topology_id": {"pattern": "^dtop-v[12]-[0-9a-f]{24}$", "type": "string"},
+    "undirected_topology_id": {"pattern": "^utop-v[12]-[0-9a-f]{24}$", "type": "string"},
+    "schema_version": {"enum": ["0.1.0", "0.2.0"]},
+    "template_id": {"type": "string", "pattern": "^tpl-(v2-)?[0-9a-f]{24}$"},
+    "structural_pattern_id": {"type": "string", "pattern": "^str-[0-9a-f]{24}$"},
+    "semantic_pattern_id": {"type": "string", "pattern": "^sem-[0-9a-f]{24}$"},
+    "pattern": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["triples", "types", "guards", "root"],
+      "properties": {
+        "triples": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/triple"}},
+        "types": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["triple", "provenance"],
+            "properties": {"triple": {"$ref": "#/$defs/triple"}, "provenance": {"$ref": "#/$defs/source"}}
+          }
+        },
+        "guards": {"type": "array", "items": {"$ref": "#/$defs/guard"}},
+        "root": {"anyOf": [{"$ref": "#/$defs/variable"}, {"type": "null"}]}
+      }
+    },
+    "answer_variables": {"$ref": "#/$defs/role", "minItems": 1},
+    "parameter_variables": {"$ref": "#/$defs/role"},
+    "existential_variables": {"$ref": "#/$defs/role"},
+    "effective_constraints": {"type": "array", "items": {"$ref": "#/$defs/guard"}},
+    "lexical_annotations": {"type": "object"},
+    "provenance": {"type": "object"},
+    "validation_status": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["formal", "partition", "constraints", "source_pattern", "compilation", "witness", "linguistic"],
+      "properties": {
+        "formal": {"const": "valid"},
+        "partition": {"const": "valid"},
+        "constraints": {"const": "valid"},
+        "source_pattern": {"const": "not_checked"},
+        "compilation": {"$ref": "#/$defs/compilation"},
+        "witness": {"const": "not_evaluated"},
+        "linguistic": {"const": "not_evaluated"}
+      }
+    },
+    "compilation_status": {"$ref": "#/$defs/compilation"},
+    "compatibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scope", "internal_validation", "historical_proof"],
+      "properties": {
+        "scope": {"enum": ["global", "parameterized"]},
+        "internal_validation": {"const": "bgp-and-rdf-guards"},
+        "historical_proof": {"type": "boolean"}
+      }
+    }
+  },
+  "if": {"properties": {"schema_version": {"const": "0.1.0"}}},
+  "then": {"properties": {"answer_variables": {"maxItems": 1}}},
+  "else": {"required": ["topology_identity_version", "family_id", "directed_topology_id", "undirected_topology_id"], "properties": {"answer_variables": {"minItems": 2}}},
+  "$defs": {
+    "variable": {"type": "string", "pattern": "^[A-Za-z_][A-Za-z_0-9]*$"},
+    "role": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/variable"}},
+    "source": {"type": "string", "minLength": 1},
+    "compilation": {"enum": ["supported", "internal_only_guards", "unsupported_rdf_serialization"]},
+    "term": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "value"],
+      "properties": {
+        "kind": {"enum": ["variable", "iri", "literal"]},
+        "value": {"type": "string"},
+        "datatype": {"type": "string", "minLength": 1},
+        "language": {"type": "string", "pattern": "^[A-Za-z]+(-[A-Za-z0-9]+)*$"}
+      },
+      "allOf": [
+        {"if": {"properties": {"kind": {"const": "variable"}}}, "then": {"properties": {"value": {"$ref": "#/$defs/variable"}}}},
+        {"if": {"properties": {"kind": {"enum": ["variable", "iri"]}}}, "then": {"not": {"anyOf": [{"required": ["datatype"]}, {"required": ["language"]}]}}},
+        {"not": {"required": ["datatype", "language"]}}
+      ]
+    },
+    "triple": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"$ref": "#/$defs/term"}},
+    "guard": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["variable", "kind", "value", "provenance"],
+      "properties": {
+        "variable": {"$ref": "#/$defs/variable"},
+        "kind": {"enum": ["iri", "blank", "literal", "datatype", "language"]},
+        "value": {"type": "string"},
+        "provenance": {"$ref": "#/$defs/source"}
+      },
+      "if": {"properties": {"kind": {"enum": ["datatype", "language"]}}},
+      "then": {"properties": {"value": {"minLength": 1}}},
+      "else": {"required": ["topology_identity_version", "family_id", "directed_topology_id", "undirected_topology_id"], "properties": {"value": {"const": ""}}}
+    }
+  }
+}

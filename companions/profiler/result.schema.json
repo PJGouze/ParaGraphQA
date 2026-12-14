@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ParaGraphQA intrinsic profile",
+  "type": "object",
+  "required": ["schema_version", "engine_version", "counts", "metrics", "radar", "costs", "provenance"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "engine_version": {"const": "0.1.8"},
+    "counts": {
+      "type": "object",
+      "required": ["rows", "references", "formulations", "context_variants"],
+      "additionalProperties": {"type": "integer", "minimum": 0}
+    },
+    "metrics": {
+      "type": "object",
+      "required": ["D01", "D02", "D03", "D04", "D05", "D06", "D07", "D08", "D09"],
+      "additionalProperties": false,
+      "patternProperties": {"^D0[1-7]$": {"$ref": "#/$defs/metric"}},
+      "properties": {
+        "D08": {
+          "allOf": [
+            {"$ref": "#/$defs/metric"},
+            {
+              "required": ["macro", "micro", "unknown", "statuses", "by_constraint_kind", "per_reference_counts"],
+              "properties": {
+                "macro": {"$ref": "#/$defs/necessity"},
+                "micro": {"$ref": "#/$defs/necessity"},
+                "unknown": {"type": "integer", "minimum": 0},
+                "statuses": {"$ref": "#/$defs/counts"},
+                "by_constraint_kind": {"type": "object", "additionalProperties": {"$ref": "#/$defs/counts"}},
+                "per_reference_counts": {"type": "array", "items": {"type": "object", "required": ["reference_key", "unknown"]}}
+              }
+            }
+          ]
+        },
+        "D09": {
+          "allOf": [
+            {"$ref": "#/$defs/metric"},
+            {
+              "required": ["variants", "statuses", "strata"],
+              "properties": {
+                "variants": {"type": "integer", "minimum": 0},
+                "statuses": {"$ref": "#/$defs/counts"},
+                "strata": {
+                  "type": "array",
+                  "items": {"allOf": [{"$ref": "#/$defs/metric"},
+                            {"required": ["key", "mode", "requested_size", "effective_sizes", "deficits"]}]}
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "radar": {
+      "type": "object",
+      "required": ["transform", "parameters", "values", "D09_by_stratum"],
+      "properties": {
+        "transform": {"type": "string"},
+        "parameters": {"type": "object"},
+        "values": {"type": "object", "additionalProperties": {"$ref": "#/$defs/unit"}},
+        "D09_by_stratum": {"type": "object", "additionalProperties": {"$ref": "#/$defs/unit"}}
+      }
+    },
+    "costs": {"type": "object", "additionalProperties": {
+      "type": "object", "additionalProperties": {"type": "number", "minimum": 0}
+    }},
+    "provenance": {
+      "type": "object",
+      "required": ["config_sha256", "sources", "snapshot", "lexical_sha256", "necessity"],
+      "properties": {
+        "config_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "sources": {"type": "array", "items": {"type": "object", "required": ["supervision_sha256", "manifest_sha256", "full_snapshot_context"]}},
+        "snapshot": {"type": ["string", "null"]},
+        "lexical_sha256": {"type": ["string", "null"]},
+        "necessity": {"type": "object"}
+      }
+    }
+  },
+  "$defs": {
+    "unit": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "counts": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}},
+    "metric": {
+      "type": "object",
+      "required": ["value", "eligible", "measured", "coverage"],
+      "properties": {
+        "value": {"type": ["number", "null"], "minimum": 0},
+        "eligible": {"type": "integer", "minimum": 0},
+        "measured": {"type": "integer", "minimum": 0},
+        "coverage": {"$ref": "#/$defs/unit"},
+        "distribution": {"$ref": "#/$defs/counts"}
+      }
+    },
+    "necessity": {
+      "type": "object",
+      "required": ["value", "bounds"],
+      "properties": {
+        "value": {"$ref": "#/$defs/unit"},
+        "bounds": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"$ref": "#/$defs/unit"}}
+      }
+    }
+  }
+}

@@ -1,0 +1,814 @@
+{
+  "context_requested": 100,
+  "normalization_sha256": "ccfa6fdcb92aac912b2f1b26565a6a5d6fdc4a44aae8af31410e3044756df293",
+  "quotas": {
+    "Balanced": {
+      "joint": {
+        "chain|multi": 15,
+        "chain|unary": 5,
+        "cycle_or_triangle|multi": 20,
+        "direct|multi": 5,
+        "direct|unary": 15,
+        "star|unary": 20,
+        "tree|unary": 20
+      },
+      "realized": {
+        "chain": 20,
+        "cycle_or_triangle": 20,
+        "direct": 20,
+        "multi": 40,
+        "star": 20,
+        "total": 100,
+        "tree": 20,
+        "unary": 60
+      },
+      "requested": {
+        "chain": 20,
+        "cycle_or_triangle": 20,
+        "direct": 20,
+        "multi": 40,
+        "star": 20,
+        "total": 100,
+        "tree": 20,
+        "unary": 60
+      }
+    },
+    "Chain-oriented unary": {
+      "joint": {
+        "chain|unary": 71,
+        "direct|unary": 19,
+        "star|unary": 10
+      },
+      "realized": {
+        "chain": 71,
+        "direct": 19,
+        "star": 10,
+        "total": 100,
+        "unary": 100
+      },
+      "requested": {
+        "chain": 71,
+        "cycle_or_triangle": 0,
+        "direct": 19,
+        "multi": 0,
+        "star": 10,
+        "total": 100,
+        "tree": 0,
+        "unary": 100
+      }
+    },
+    "Relational": {
+      "joint": {
+        "chain|multi": 20,
+        "cycle_or_triangle|multi": 20,
+        "star|multi": 20,
+        "star|unary": 10,
+        "tree|unary": 30
+      },
+      "realized": {
+        "chain": 20,
+        "cycle_or_triangle": 20,
+        "multi": 60,
+        "star": 30,
+        "total": 100,
+        "tree": 30,
+        "unary": 40
+      },
+      "requested": {
+        "chain": 20,
+        "cycle_or_triangle": 20,
+        "direct": 0,
+        "multi": 60,
+        "star": 30,
+        "total": 100,
+        "tree": 30,
+        "unary": 40
+      }
+    }
+  },
+  "radars": {
+    "controllability": [
+      {
+        "context": {
+          "configuration_sha256": "20117511c48b201f69d7774baa5fcb2b7590c10088b84bc42c62f321b576a5e8",
+          "index": 1,
+          "key": "d5da884eca70b72f1560178dc509840e282d17c3c72249a20d1c942812c0c9bf",
+          "mode": "explicit",
+          "requested_size": 100
+        },
+        "label": "Chain-oriented unary",
+        "metrics": [
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D01",
+            "normalized": 0.4194484760522496,
+            "raw": 2.89,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D02",
+            "normalized": 0.5302246250818177,
+            "raw": 17.930153858346557,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D03",
+            "normalized": 0.328015412812714,
+            "raw": 8.321940541501458,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D04",
+            "normalized": 0.6116504854368932,
+            "raw": 25.2,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D05",
+            "normalized": 0.0,
+            "raw": 1.0,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D06",
+            "normalized": 0.6971131093232371,
+            "raw": 73.65,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 418,
+            "measured": 418,
+            "metric": "D07",
+            "normalized": 0.0,
+            "raw": 0.0,
+            "status": "defined",
+            "unqualified_alias_diagnostic": {
+              "ambiguous": 0,
+              "coverage": null,
+              "eligible": 0,
+              "measured": 0,
+              "value": null
+            }
+          },
+          {
+            "coverage": 0.8292682926829268,
+            "eligible": 123,
+            "macro": {
+              "bounds": [
+                0.4269005847953216,
+                0.6198830409356726
+              ],
+              "decided_references": 51,
+              "eligible_references": 57,
+              "value": 0.5751633986928104
+            },
+            "measured": 102,
+            "metric": "D08",
+            "micro": {
+              "bounds": [
+                0.44715447154471544,
+                0.6178861788617886
+              ],
+              "value": 0.5392156862745098
+            },
+            "normalized": 0.5751633986928104,
+            "raw": 0.5751633986928104,
+            "status": "conditional",
+            "statuses": {
+              "binding_limit": 21,
+              "changed": 55,
+              "unchanged": 47
+            },
+            "unknown": 21
+          },
+          {
+            "coverage": 1.0,
+            "effective_sizes": {
+              "100": 81,
+              "120": 2,
+              "1200": 1,
+              "126": 2,
+              "128": 1,
+              "138": 2,
+              "140": 2,
+              "142": 2,
+              "146": 2,
+              "148": 1,
+              "154": 1,
+              "2500": 1,
+              "300": 2
+            },
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D09",
+            "normalized": 0.7089,
+            "raw": 0.7089,
+            "status": "defined",
+            "stratum": {
+              "configuration_sha256": "20117511c48b201f69d7774baa5fcb2b7590c10088b84bc42c62f321b576a5e8",
+              "index": 1,
+              "key": "d5da884eca70b72f1560178dc509840e282d17c3c72249a20d1c942812c0c9bf",
+              "mode": "explicit",
+              "requested_size": 100
+            }
+          }
+        ]
+      },
+      {
+        "context": {
+          "configuration_sha256": "20117511c48b201f69d7774baa5fcb2b7590c10088b84bc42c62f321b576a5e8",
+          "index": 1,
+          "key": "d5da884eca70b72f1560178dc509840e282d17c3c72249a20d1c942812c0c9bf",
+          "mode": "explicit",
+          "requested_size": 100
+        },
+        "label": "Relational",
+        "metrics": [
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D01",
+            "normalized": 0.5092024539877301,
+            "raw": 4.15,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D02",
+            "normalized": 0.755423021424785,
+            "raw": 47.330383944484936,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D03",
+            "normalized": 0.6201795030728523,
+            "raw": 25.492339463915528,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D04",
+            "normalized": 0.8677467349975203,
+            "raw": 104.98,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D05",
+            "normalized": 0.33774834437086093,
+            "raw": 2.02,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D06",
+            "normalized": 0.8627610756100699,
+            "raw": 201.17,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 539,
+            "measured": 539,
+            "metric": "D07",
+            "normalized": 0.0,
+            "raw": 0.0,
+            "status": "defined",
+            "unqualified_alias_diagnostic": {
+              "ambiguous": 0,
+              "coverage": null,
+              "eligible": 0,
+              "measured": 0,
+              "value": null
+            }
+          },
+          {
+            "coverage": 0.9349112426035503,
+            "eligible": 169,
+            "macro": {
+              "bounds": [
+                0.14555555555555555,
+                0.25222222222222224
+              ],
+              "decided_references": 67,
+              "eligible_references": 75,
+              "value": 0.16293532338308456
+            },
+            "measured": 158,
+            "metric": "D08",
+            "micro": {
+              "bounds": [
+                0.11242603550295859,
+                0.17751479289940827
+              ],
+              "value": 0.12025316455696203
+            },
+            "normalized": 0.16293532338308456,
+            "raw": 0.16293532338308456,
+            "status": "conditional",
+            "statuses": {
+              "binding_limit": 11,
+              "changed": 19,
+              "unchanged": 139
+            },
+            "unknown": 11
+          },
+          {
+            "coverage": 1.0,
+            "effective_sizes": {
+              "100": 84,
+              "200": 1,
+              "201": 3,
+              "202": 1,
+              "2400": 1,
+              "2412": 1,
+              "2512": 2,
+              "2600": 1,
+              "300": 4,
+              "363": 1,
+              "3700": 1
+            },
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D09",
+            "normalized": 0.6987000000000001,
+            "raw": 0.6987000000000001,
+            "status": "defined",
+            "stratum": {
+              "configuration_sha256": "20117511c48b201f69d7774baa5fcb2b7590c10088b84bc42c62f321b576a5e8",
+              "index": 1,
+              "key": "d5da884eca70b72f1560178dc509840e282d17c3c72249a20d1c942812c0c9bf",
+              "mode": "explicit",
+              "requested_size": 100
+            }
+          }
+        ]
+      },
+      {
+        "context": {
+          "configuration_sha256": "20117511c48b201f69d7774baa5fcb2b7590c10088b84bc42c62f321b576a5e8",
+          "index": 1,
+          "key": "d5da884eca70b72f1560178dc509840e282d17c3c72249a20d1c942812c0c9bf",
+          "mode": "explicit",
+          "requested_size": 100
+        },
+        "label": "Balanced",
+        "metrics": [
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D01",
+            "normalized": 0.4616419919246299,
+            "raw": 3.43,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D02",
+            "normalized": 0.746775878938247,
+            "raw": 45.23606304607133,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D03",
+            "normalized": 0.5523265839329764,
+            "raw": 19.506568542265796,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D04",
+            "normalized": 0.8797082926095783,
+            "raw": 117.01,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D05",
+            "normalized": 0.23664122137404583,
+            "raw": 1.62,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D06",
+            "normalized": 0.860615036152975,
+            "raw": 197.58,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 463,
+            "measured": 463,
+            "metric": "D07",
+            "normalized": 0.0,
+            "raw": 0.0,
+            "status": "defined",
+            "unqualified_alias_diagnostic": {
+              "ambiguous": 0,
+              "coverage": null,
+              "eligible": 0,
+              "measured": 0,
+              "value": null
+            }
+          },
+          {
+            "coverage": 0.9387755102040817,
+            "eligible": 147,
+            "macro": {
+              "bounds": [
+                0.17578125,
+                0.2747395833333333
+              ],
+              "decided_references": 58,
+              "eligible_references": 64,
+              "value": 0.19971264367816094
+            },
+            "measured": 138,
+            "metric": "D08",
+            "micro": {
+              "bounds": [
+                0.14285714285714285,
+                0.20408163265306123
+              ],
+              "value": 0.15217391304347827
+            },
+            "normalized": 0.19971264367816094,
+            "raw": 0.19971264367816094,
+            "status": "conditional",
+            "statuses": {
+              "binding_limit": 9,
+              "changed": 21,
+              "unchanged": 117
+            },
+            "unknown": 9
+          },
+          {
+            "coverage": 1.0,
+            "effective_sizes": {
+              "100": 82,
+              "1200": 4,
+              "126": 1,
+              "200": 1,
+              "201": 3,
+              "202": 1,
+              "2412": 1,
+              "2512": 1,
+              "2600": 1,
+              "300": 3,
+              "363": 1,
+              "3700": 1
+            },
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D09",
+            "normalized": 0.6859999999999999,
+            "raw": 0.6859999999999999,
+            "status": "defined",
+            "stratum": {
+              "configuration_sha256": "20117511c48b201f69d7774baa5fcb2b7590c10088b84bc42c62f321b576a5e8",
+              "index": 1,
+              "key": "d5da884eca70b72f1560178dc509840e282d17c3c72249a20d1c942812c0c9bf",
+              "mode": "explicit",
+              "requested_size": 100
+            }
+          }
+        ]
+      }
+    ],
+    "cross_domain": [
+      {
+        "context": {
+          "configuration_sha256": "20117511c48b201f69d7774baa5fcb2b7590c10088b84bc42c62f321b576a5e8",
+          "index": 1,
+          "key": "d5da884eca70b72f1560178dc509840e282d17c3c72249a20d1c942812c0c9bf",
+          "mode": "explicit",
+          "requested_size": 100
+        },
+        "label": "Nobel",
+        "metrics": [
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D01",
+            "normalized": 0.4798439531859558,
+            "raw": 3.69,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D02",
+            "normalized": 0.6305828795260658,
+            "raw": 26.604506853272362,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D03",
+            "normalized": 0.5407079166795067,
+            "raw": 18.65895612995581,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D04",
+            "normalized": 0.8870216071176388,
+            "raw": 125.62,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D05",
+            "normalized": 0.36507936507936506,
+            "raw": 2.15,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D06",
+            "normalized": 0.9101275066000112,
+            "raw": 324.06,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 453,
+            "measured": 453,
+            "metric": "D07",
+            "normalized": 0.0,
+            "raw": 0.0,
+            "status": "defined",
+            "unqualified_alias_diagnostic": {
+              "ambiguous": 0,
+              "coverage": null,
+              "eligible": 0,
+              "measured": 0,
+              "value": null
+            }
+          },
+          {
+            "coverage": 0.9601769911504425,
+            "eligible": 226,
+            "macro": {
+              "bounds": [
+                0.39841269841269844,
+                0.4791666666666667
+              ],
+              "decided_references": 78,
+              "eligible_references": 84,
+              "value": 0.4316239316239316
+            },
+            "measured": 217,
+            "metric": "D08",
+            "micro": {
+              "bounds": [
+                0.3672566371681416,
+                0.40707964601769914
+              ],
+              "value": 0.3824884792626728
+            },
+            "normalized": 0.4316239316239316,
+            "raw": 0.4316239316239316,
+            "status": "conditional",
+            "statuses": {
+              "binding_limit": 9,
+              "changed": 83,
+              "unchanged": 134
+            },
+            "unknown": 9
+          },
+          {
+            "coverage": 1.0,
+            "effective_sizes": {
+              "100": 83,
+              "1032": 1,
+              "113": 1,
+              "1239": 1,
+              "139": 1,
+              "2051": 1,
+              "246": 1,
+              "2732": 1,
+              "297": 1,
+              "298": 1,
+              "3033": 1,
+              "3054": 1,
+              "350": 1,
+              "363": 1,
+              "3830": 1,
+              "3873": 1,
+              "4028": 1,
+              "5035": 1
+            },
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D09",
+            "normalized": 0.7606999999999999,
+            "raw": 0.7606999999999999,
+            "status": "defined",
+            "stratum": {
+              "configuration_sha256": "20117511c48b201f69d7774baa5fcb2b7590c10088b84bc42c62f321b576a5e8",
+              "index": 1,
+              "key": "d5da884eca70b72f1560178dc509840e282d17c3c72249a20d1c942812c0c9bf",
+              "mode": "explicit",
+              "requested_size": 100
+            }
+          }
+        ]
+      },
+      {
+        "context": {
+          "configuration_sha256": "20117511c48b201f69d7774baa5fcb2b7590c10088b84bc42c62f321b576a5e8",
+          "index": 1,
+          "key": "d5da884eca70b72f1560178dc509840e282d17c3c72249a20d1c942812c0c9bf",
+          "mode": "explicit",
+          "requested_size": 100
+        },
+        "label": "Flight 2",
+        "metrics": [
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D01",
+            "normalized": 0.49748743718592964,
+            "raw": 3.96,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D02",
+            "normalized": 0.544687978060828,
+            "raw": 18.94444090475596,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D03",
+            "normalized": 0.46645389393378167,
+            "raw": 14.113784037509877,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D04",
+            "normalized": 0.8213488164359088,
+            "raw": 73.56,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D05",
+            "normalized": 0.36908517350157727,
+            "raw": 2.17,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D06",
+            "normalized": 0.8585885368332671,
+            "raw": 194.29,
+            "status": "defined"
+          },
+          {
+            "coverage": 1.0,
+            "eligible": 499,
+            "measured": 499,
+            "metric": "D07",
+            "normalized": 0.0,
+            "raw": 0.0,
+            "status": "defined",
+            "unqualified_alias_diagnostic": {
+              "ambiguous": 168,
+              "candidate_mentions": 168,
+              "coverage": 1.0,
+              "eligible": 168,
+              "measured": 168,
+              "value": 1.0
+            }
+          },
+          {
+            "coverage": 0.9758454106280193,
+            "eligible": 207,
+            "macro": {
+              "bounds": [
+                0.2380392156862745,
+                0.2762745098039216
+              ],
+              "decided_references": 82,
+              "eligible_references": 85,
+              "value": 0.2467479674796748
+            },
+            "measured": 202,
+            "metric": "D08",
+            "micro": {
+              "bounds": [
+                0.18840579710144928,
+                0.21256038647342995
+              ],
+              "value": 0.19306930693069307
+            },
+            "normalized": 0.2467479674796748,
+            "raw": 0.2467479674796748,
+            "status": "conditional",
+            "statuses": {
+              "binding_limit": 5,
+              "changed": 39,
+              "unchanged": 163
+            },
+            "unknown": 5
+          },
+          {
+            "coverage": 1.0,
+            "effective_sizes": {
+              "100": 87,
+              "1130": 1,
+              "126": 1,
+              "201": 4,
+              "2600": 2,
+              "2700": 1,
+              "300": 2,
+              "3700": 1,
+              "3712": 1
+            },
+            "eligible": 100,
+            "measured": 100,
+            "metric": "D09",
+            "normalized": 0.7242999999999999,
+            "raw": 0.7242999999999999,
+            "status": "defined",
+            "stratum": {
+              "configuration_sha256": "20117511c48b201f69d7774baa5fcb2b7590c10088b84bc42c62f321b576a5e8",
+              "index": 1,
+              "key": "d5da884eca70b72f1560178dc509840e282d17c3c72249a20d1c942812c0c9bf",
+              "mode": "explicit",
+              "requested_size": 100
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

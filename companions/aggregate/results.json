@@ -1,0 +1,2941 @@
+{
+  "comparisons": [
+    {
+      "a": "Chain-oriented unary",
+      "b": "Relational",
+      "exported": {
+        "arity_tv": 0.6,
+        "intersection": 10,
+        "jaccard": 0.05263157894736842,
+        "joint_tv": 0.9,
+        "topology_tv": 0.7,
+        "union": 190
+      },
+      "selected": {
+        "arity_tv": 0.6,
+        "intersection": 10,
+        "jaccard": 0.05263157894736842,
+        "joint_tv": 0.9,
+        "topology_tv": 0.7,
+        "union": 190
+      }
+    },
+    {
+      "a": "Chain-oriented unary",
+      "b": "Balanced",
+      "exported": {
+        "arity_tv": 0.4,
+        "intersection": 30,
+        "jaccard": 0.17647058823529413,
+        "joint_tv": 0.7,
+        "topology_tv": 0.51,
+        "union": 170
+      },
+      "selected": {
+        "arity_tv": 0.4,
+        "intersection": 30,
+        "jaccard": 0.17647058823529413,
+        "joint_tv": 0.7,
+        "topology_tv": 0.51,
+        "union": 170
+      }
+    },
+    {
+      "a": "Relational",
+      "b": "Balanced",
+      "exported": {
+        "arity_tv": 0.19999999999999996,
+        "intersection": 65,
+        "jaccard": 0.48148148148148145,
+        "joint_tv": 0.35,
+        "topology_tv": 0.19999999999999998,
+        "union": 135
+      },
+      "selected": {
+        "arity_tv": 0.19999999999999996,
+        "intersection": 65,
+        "jaccard": 0.48148148148148145,
+        "joint_tv": 0.35,
+        "topology_tv": 0.19999999999999998,
+        "union": 135
+      }
+    }
+  ],
+  "controllability": {
+    "Balanced": {
+      "D08": {
+        "coverage": 0.9387755102040817,
+        "eligible": 147,
+        "estimate_scope": "conditional",
+        "macro": {
+          "bounds": [
+            0.17578125,
+            0.2747395833333333
+          ],
+          "decided_references": 58,
+          "eligible_references": 64,
+          "value": 0.19971264367816094
+        },
+        "measured": 138,
+        "micro": {
+          "bounds": [
+            0.14285714285714285,
+            0.20408163265306123
+          ],
+          "value": 0.15217391304347827
+        },
+        "statuses": {
+          "binding_limit": 9,
+          "changed": 21,
+          "unchanged": 117
+        },
+        "unknown": 9
+      },
+      "D09": [
+        {
+          "deficits": {
+            "0": 100
+          },
+          "effective_sizes": {
+            "100": 2,
+            "1200": 4,
+            "126": 1,
+            "200": 1,
+            "201": 3,
+            "202": 1,
+            "2412": 1,
+            "2512": 1,
+            "2600": 1,
+            "30": 72,
+            "300": 3,
+            "363": 1,
+            "3700": 1,
+            "38": 1,
+            "39": 1,
+            "40": 1,
+            "55": 1,
+            "57": 1,
+            "61": 1,
+            "62": 1,
+            "69": 1
+          },
+          "eligible": 100,
+          "requested_size": 30,
+          "value": 0.48033333333333333
+        },
+        {
+          "deficits": {
+            "0": 100
+          },
+          "effective_sizes": {
+            "100": 82,
+            "1200": 4,
+            "126": 1,
+            "200": 1,
+            "201": 3,
+            "202": 1,
+            "2412": 1,
+            "2512": 1,
+            "2600": 1,
+            "300": 3,
+            "363": 1,
+            "3700": 1
+          },
+          "eligible": 100,
+          "requested_size": 100,
+          "value": 0.6859999999999999
+        }
+      ],
+      "private_dataset_manifest_sha256": "a76ce55919154b3f3d60751c1cbee5bbc1b35fa601fb31c37199bd65a5d203db",
+      "stages": {
+        "composition": {
+          "allocation_status": "exact",
+          "cpu_seconds": 0.02298885000000439,
+          "native_feasibility": "feasible",
+          "parent_peak_rss_kib": 1067260,
+          "selected": {
+            "joint": {
+              "chain|multi": 15,
+              "chain|unary": 5,
+              "cycle_or_triangle|multi": 20,
+              "direct|multi": 5,
+              "direct|unary": 15,
+              "star|unary": 20,
+              "tree|unary": 20
+            },
+            "marginals": {
+              "chain": 20,
+              "cycle_or_triangle": 20,
+              "direct": 20,
+              "multi": 40,
+              "star": 20,
+              "tree": 20,
+              "unary": 60
+            },
+            "total": 100
+          },
+          "solver_states": 26,
+          "status": "completed",
+          "target": {
+            "chain": 20,
+            "cycle_or_triangle": 20,
+            "direct": 20,
+            "multi": 40,
+            "star": 20,
+            "tree": 20,
+            "unary": 60
+          },
+          "wall_seconds": 0.024210864008637145
+        },
+        "contextualization": {
+          "cpu_seconds": 4.527420547999995,
+          "parent_peak_rss_kib": 1067260,
+          "status": "completed",
+          "statuses": {
+            "verified": 100
+          },
+          "wall_seconds": 71.25366281099559,
+          "worker_cpu_seconds": 67.44378500000003,
+          "worker_peak_individual_rss_kib": 847960,
+          "worker_wall_seconds": 70.18483421597921
+        },
+        "export": {
+          "context_sizes": [
+            {
+              "count": 72,
+              "deficit": 0,
+              "effective": 30,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 38,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 39,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 40,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 55,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 57,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 61,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 62,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 69,
+              "requested": 30
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 100,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 126,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 200,
+              "requested": 30
+            },
+            {
+              "count": 3,
+              "deficit": 0,
+              "effective": 201,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 202,
+              "requested": 30
+            },
+            {
+              "count": 3,
+              "deficit": 0,
+              "effective": 300,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 363,
+              "requested": 30
+            },
+            {
+              "count": 4,
+              "deficit": 0,
+              "effective": 1200,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 2412,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 2512,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 2600,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 3700,
+              "requested": 30
+            },
+            {
+              "count": 82,
+              "deficit": 0,
+              "effective": 100,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 126,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 200,
+              "requested": 100
+            },
+            {
+              "count": 3,
+              "deficit": 0,
+              "effective": 201,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 202,
+              "requested": 100
+            },
+            {
+              "count": 3,
+              "deficit": 0,
+              "effective": 300,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 363,
+              "requested": 100
+            },
+            {
+              "count": 4,
+              "deficit": 0,
+              "effective": 1200,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 2412,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 2512,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 2600,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 3700,
+              "requested": 100
+            }
+          ],
+          "contexts": 200,
+          "cpu_seconds": 13.028540174999996,
+          "exported": {
+            "joint": {
+              "chain|multi": 15,
+              "chain|unary": 5,
+              "cycle_or_triangle|multi": 20,
+              "direct|multi": 5,
+              "direct|unary": 15,
+              "star|unary": 20,
+              "tree|unary": 20
+            },
+            "marginals": {
+              "chain": 20,
+              "cycle_or_triangle": 20,
+              "direct": 20,
+              "multi": 40,
+              "star": 20,
+              "tree": 20,
+              "unary": 60
+            },
+            "total": 100
+          },
+          "failed_references": 0,
+          "parent_peak_rss_kib": 1081880,
+          "status": "completed",
+          "wall_seconds": 13.040457900002366
+        },
+        "metrics": {
+          "coverage": {
+            "D01": 1.0,
+            "D02": 1.0,
+            "D03": 1.0,
+            "D04": 1.0,
+            "D05": 1.0,
+            "D06": 1.0,
+            "D07": 1.0,
+            "D08": 0.9387755102040817,
+            "D09": 1.0
+          },
+          "cpu_seconds": 7.9320188119999955,
+          "parent_peak_rss_kib": 1081880,
+          "status": "completed",
+          "wall_seconds": 25.04735400401114
+        },
+        "validation": {
+          "cpu_seconds": 3.0970275040000033,
+          "parent_peak_rss_kib": 1067260,
+          "status": "completed",
+          "statuses": {
+            "verified": 100
+          },
+          "wall_seconds": 17.117473335994873,
+          "worker_cpu_seconds": 13.975719999999995,
+          "worker_peak_individual_rss_kib": 872272,
+          "worker_wall_seconds": 17.032346818086808
+        }
+      }
+    },
+    "Chain-oriented unary": {
+      "D08": {
+        "coverage": 0.8292682926829268,
+        "eligible": 123,
+        "estimate_scope": "conditional",
+        "macro": {
+          "bounds": [
+            0.4269005847953216,
+            0.6198830409356726
+          ],
+          "decided_references": 51,
+          "eligible_references": 57,
+          "value": 0.5751633986928104
+        },
+        "measured": 102,
+        "micro": {
+          "bounds": [
+            0.44715447154471544,
+            0.6178861788617886
+          ],
+          "value": 0.5392156862745098
+        },
+        "statuses": {
+          "binding_limit": 21,
+          "changed": 55,
+          "unchanged": 47
+        },
+        "unknown": 21
+      },
+      "D09": [
+        {
+          "deficits": {
+            "0": 100
+          },
+          "effective_sizes": {
+            "100": 2,
+            "120": 2,
+            "1200": 1,
+            "126": 2,
+            "128": 1,
+            "138": 2,
+            "140": 2,
+            "142": 2,
+            "146": 2,
+            "148": 1,
+            "154": 1,
+            "2500": 1,
+            "30": 75,
+            "300": 2,
+            "32": 1,
+            "33": 1,
+            "34": 1,
+            "38": 1
+          },
+          "eligible": 100,
+          "requested_size": 30,
+          "value": 0.5253333333333333
+        },
+        {
+          "deficits": {
+            "0": 100
+          },
+          "effective_sizes": {
+            "100": 81,
+            "120": 2,
+            "1200": 1,
+            "126": 2,
+            "128": 1,
+            "138": 2,
+            "140": 2,
+            "142": 2,
+            "146": 2,
+            "148": 1,
+            "154": 1,
+            "2500": 1,
+            "300": 2
+          },
+          "eligible": 100,
+          "requested_size": 100,
+          "value": 0.7089
+        }
+      ],
+      "private_dataset_manifest_sha256": "8196128355165d92365e51e65e6b34529c153dabd5408565c190ded1413ae13e",
+      "stages": {
+        "composition": {
+          "allocation_status": "exact",
+          "cpu_seconds": 0.017301097999999904,
+          "native_feasibility": "feasible",
+          "parent_peak_rss_kib": 790628,
+          "selected": {
+            "joint": {
+              "chain|unary": 71,
+              "direct|unary": 19,
+              "star|unary": 10
+            },
+            "marginals": {
+              "chain": 71,
+              "direct": 19,
+              "star": 10,
+              "unary": 100
+            },
+            "total": 100
+          },
+          "solver_states": 5,
+          "status": "completed",
+          "target": {
+            "chain": 71,
+            "cycle_or_triangle": 0,
+            "direct": 19,
+            "multi": 0,
+            "star": 10,
+            "tree": 0,
+            "unary": 100
+          },
+          "wall_seconds": 0.0187261670071166
+        },
+        "contextualization": {
+          "cpu_seconds": 2.7190642240000003,
+          "parent_peak_rss_kib": 790628,
+          "status": "completed",
+          "statuses": {
+            "verified": 100
+          },
+          "wall_seconds": 52.22086579899769,
+          "worker_cpu_seconds": 50.020364999999984,
+          "worker_peak_individual_rss_kib": 712168,
+          "worker_wall_seconds": 52.03411543398397
+        },
+        "export": {
+          "context_sizes": [
+            {
+              "count": 75,
+              "deficit": 0,
+              "effective": 30,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 32,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 33,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 34,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 38,
+              "requested": 30
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 100,
+              "requested": 30
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 120,
+              "requested": 30
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 126,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 128,
+              "requested": 30
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 138,
+              "requested": 30
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 140,
+              "requested": 30
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 142,
+              "requested": 30
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 146,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 148,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 154,
+              "requested": 30
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 300,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 1200,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 2500,
+              "requested": 30
+            },
+            {
+              "count": 81,
+              "deficit": 0,
+              "effective": 100,
+              "requested": 100
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 120,
+              "requested": 100
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 126,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 128,
+              "requested": 100
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 138,
+              "requested": 100
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 140,
+              "requested": 100
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 142,
+              "requested": 100
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 146,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 148,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 154,
+              "requested": 100
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 300,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 1200,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 2500,
+              "requested": 100
+            }
+          ],
+          "contexts": 200,
+          "cpu_seconds": 4.875269911,
+          "exported": {
+            "joint": {
+              "chain|unary": 71,
+              "direct|unary": 19,
+              "star|unary": 10
+            },
+            "marginals": {
+              "chain": 71,
+              "direct": 19,
+              "star": 10,
+              "unary": 100
+            },
+            "total": 100
+          },
+          "failed_references": 0,
+          "parent_peak_rss_kib": 833228,
+          "status": "completed",
+          "wall_seconds": 4.878247774002375
+        },
+        "metrics": {
+          "coverage": {
+            "D01": 1.0,
+            "D02": 1.0,
+            "D03": 1.0,
+            "D04": 1.0,
+            "D05": 1.0,
+            "D06": 1.0,
+            "D07": 1.0,
+            "D08": 0.8292682926829268,
+            "D09": 1.0
+          },
+          "cpu_seconds": 4.448493565,
+          "parent_peak_rss_kib": 833228,
+          "status": "completed",
+          "wall_seconds": 14.93764044099953
+        },
+        "validation": {
+          "cpu_seconds": 1.8618803229999994,
+          "parent_peak_rss_kib": 790628,
+          "status": "completed",
+          "statuses": {
+            "verified": 100
+          },
+          "wall_seconds": 8.576436037008534,
+          "worker_cpu_seconds": 6.552021,
+          "worker_peak_individual_rss_kib": 653792,
+          "worker_wall_seconds": 8.508938108978327
+        }
+      }
+    },
+    "Relational": {
+      "D08": {
+        "coverage": 0.9349112426035503,
+        "eligible": 169,
+        "estimate_scope": "conditional",
+        "macro": {
+          "bounds": [
+            0.14555555555555555,
+            0.25222222222222224
+          ],
+          "decided_references": 67,
+          "eligible_references": 75,
+          "value": 0.16293532338308456
+        },
+        "measured": 158,
+        "micro": {
+          "bounds": [
+            0.11242603550295859,
+            0.17751479289940827
+          ],
+          "value": 0.12025316455696203
+        },
+        "statuses": {
+          "binding_limit": 11,
+          "changed": 19,
+          "unchanged": 139
+        },
+        "unknown": 11
+      },
+      "D09": [
+        {
+          "deficits": {
+            "0": 100
+          },
+          "effective_sizes": {
+            "200": 1,
+            "201": 3,
+            "202": 1,
+            "2400": 1,
+            "2412": 1,
+            "2512": 2,
+            "2600": 1,
+            "30": 74,
+            "300": 4,
+            "35": 1,
+            "363": 1,
+            "3700": 1,
+            "38": 1,
+            "39": 1,
+            "40": 1,
+            "42": 1,
+            "55": 1,
+            "57": 1,
+            "61": 1,
+            "62": 1,
+            "69": 1
+          },
+          "eligible": 100,
+          "requested_size": 30,
+          "value": 0.435
+        },
+        {
+          "deficits": {
+            "0": 100
+          },
+          "effective_sizes": {
+            "100": 84,
+            "200": 1,
+            "201": 3,
+            "202": 1,
+            "2400": 1,
+            "2412": 1,
+            "2512": 2,
+            "2600": 1,
+            "300": 4,
+            "363": 1,
+            "3700": 1
+          },
+          "eligible": 100,
+          "requested_size": 100,
+          "value": 0.6987000000000001
+        }
+      ],
+      "private_dataset_manifest_sha256": "3d1adc6d613b381d3afb1c497032fe5409da66b0c739bf08f743cfd274b925a5",
+      "stages": {
+        "composition": {
+          "allocation_status": "exact",
+          "cpu_seconds": 0.021655160999998202,
+          "native_feasibility": "feasible",
+          "parent_peak_rss_kib": 833228,
+          "selected": {
+            "joint": {
+              "chain|multi": 20,
+              "cycle_or_triangle|multi": 20,
+              "star|multi": 20,
+              "star|unary": 10,
+              "tree|unary": 30
+            },
+            "marginals": {
+              "chain": 20,
+              "cycle_or_triangle": 20,
+              "multi": 60,
+              "star": 30,
+              "tree": 30,
+              "unary": 40
+            },
+            "total": 100
+          },
+          "solver_states": 11,
+          "status": "completed",
+          "target": {
+            "chain": 20,
+            "cycle_or_triangle": 20,
+            "direct": 0,
+            "multi": 60,
+            "star": 30,
+            "tree": 30,
+            "unary": 40
+          },
+          "wall_seconds": 0.023151649002102204
+        },
+        "contextualization": {
+          "cpu_seconds": 4.665263052,
+          "parent_peak_rss_kib": 835268,
+          "status": "completed",
+          "statuses": {
+            "verified": 100
+          },
+          "wall_seconds": 76.06655737200344,
+          "worker_cpu_seconds": 72.16441499999999,
+          "worker_peak_individual_rss_kib": 827388,
+          "worker_wall_seconds": 74.78553688590182
+        },
+        "export": {
+          "context_sizes": [
+            {
+              "count": 74,
+              "deficit": 0,
+              "effective": 30,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 35,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 38,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 39,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 40,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 42,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 55,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 57,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 61,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 62,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 69,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 200,
+              "requested": 30
+            },
+            {
+              "count": 3,
+              "deficit": 0,
+              "effective": 201,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 202,
+              "requested": 30
+            },
+            {
+              "count": 4,
+              "deficit": 0,
+              "effective": 300,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 363,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 2400,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 2412,
+              "requested": 30
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 2512,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 2600,
+              "requested": 30
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 3700,
+              "requested": 30
+            },
+            {
+              "count": 84,
+              "deficit": 0,
+              "effective": 100,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 200,
+              "requested": 100
+            },
+            {
+              "count": 3,
+              "deficit": 0,
+              "effective": 201,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 202,
+              "requested": 100
+            },
+            {
+              "count": 4,
+              "deficit": 0,
+              "effective": 300,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 363,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 2400,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 2412,
+              "requested": 100
+            },
+            {
+              "count": 2,
+              "deficit": 0,
+              "effective": 2512,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 2600,
+              "requested": 100
+            },
+            {
+              "count": 1,
+              "deficit": 0,
+              "effective": 3700,
+              "requested": 100
+            }
+          ],
+          "contexts": 200,
+          "cpu_seconds": 13.148383061999997,
+          "exported": {
+            "joint": {
+              "chain|multi": 20,
+              "cycle_or_triangle|multi": 20,
+              "star|multi": 20,
+              "star|unary": 10,
+              "tree|unary": 30
+            },
+            "marginals": {
+              "chain": 20,
+              "cycle_or_triangle": 20,
+              "multi": 60,
+              "star": 30,
+              "tree": 30,
+              "unary": 40
+            },
+            "total": 100
+          },
+          "failed_references": 0,
+          "parent_peak_rss_kib": 1067260,
+          "status": "completed",
+          "wall_seconds": 13.16173489499488
+        },
+        "metrics": {
+          "coverage": {
+            "D01": 1.0,
+            "D02": 1.0,
+            "D03": 1.0,
+            "D04": 1.0,
+            "D05": 1.0,
+            "D06": 1.0,
+            "D07": 1.0,
+            "D08": 0.9349112426035503,
+            "D09": 1.0
+          },
+          "cpu_seconds": 8.452336347000006,
+          "parent_peak_rss_kib": 1067260,
+          "status": "completed",
+          "wall_seconds": 24.14950935500383
+        },
+        "validation": {
+          "cpu_seconds": 2.317192586000001,
+          "parent_peak_rss_kib": 833228,
+          "status": "completed",
+          "statuses": {
+            "verified": 100
+          },
+          "wall_seconds": 11.287360499001807,
+          "worker_cpu_seconds": 8.841697999999997,
+          "worker_peak_individual_rss_kib": 746648,
+          "worker_wall_seconds": 11.203880235974793
+        }
+      }
+    }
+  },
+  "cross_domain": {
+    "flight-2": {
+      "D08": {
+        "coverage": 0.9758454106280193,
+        "eligible": 207,
+        "macro": {
+          "bounds": [
+            0.2380392156862745,
+            0.2762745098039216
+          ],
+          "decided_references": 82,
+          "eligible_references": 85,
+          "value": 0.2467479674796748
+        },
+        "measured": 202,
+        "micro": {
+          "bounds": [
+            0.18840579710144928,
+            0.21256038647342995
+          ],
+          "value": 0.19306930693069307
+        },
+        "scope": "conditional",
+        "statuses": {
+          "binding_limit": 5,
+          "changed": 39,
+          "unchanged": 163
+        },
+        "unknown": 5
+      },
+      "D09": [
+        {
+          "deficits": {
+            "0": 100
+          },
+          "effective_sizes": {
+            "1130": 1,
+            "126": 1,
+            "201": 4,
+            "2600": 2,
+            "2700": 1,
+            "30": 72,
+            "300": 2,
+            "31": 2,
+            "33": 1,
+            "34": 2,
+            "35": 1,
+            "36": 2,
+            "37": 1,
+            "3700": 1,
+            "3712": 1,
+            "38": 1,
+            "40": 1,
+            "50": 1,
+            "56": 1,
+            "60": 1,
+            "84": 1
+          },
+          "eligible": 100,
+          "requested_size": 30,
+          "value": 0.446
+        },
+        {
+          "deficits": {
+            "0": 100
+          },
+          "effective_sizes": {
+            "100": 87,
+            "1130": 1,
+            "126": 1,
+            "201": 4,
+            "2600": 2,
+            "2700": 1,
+            "300": 2,
+            "3700": 1,
+            "3712": 1
+          },
+          "eligible": 100,
+          "requested_size": 100,
+          "value": 0.7242999999999999
+        }
+      ],
+      "context_histogram": [
+        {
+          "deficit": 0,
+          "effective": 30,
+          "requested": 30,
+          "rows": 72
+        },
+        {
+          "deficit": 0,
+          "effective": 31,
+          "requested": 30,
+          "rows": 2
+        },
+        {
+          "deficit": 0,
+          "effective": 33,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 34,
+          "requested": 30,
+          "rows": 2
+        },
+        {
+          "deficit": 0,
+          "effective": 35,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 36,
+          "requested": 30,
+          "rows": 2
+        },
+        {
+          "deficit": 0,
+          "effective": 37,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 38,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 40,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 50,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 56,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 60,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 84,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 126,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 201,
+          "requested": 30,
+          "rows": 4
+        },
+        {
+          "deficit": 0,
+          "effective": 300,
+          "requested": 30,
+          "rows": 2
+        },
+        {
+          "deficit": 0,
+          "effective": 1130,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 2600,
+          "requested": 30,
+          "rows": 2
+        },
+        {
+          "deficit": 0,
+          "effective": 2700,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3700,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3712,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 100,
+          "requested": 100,
+          "rows": 87
+        },
+        {
+          "deficit": 0,
+          "effective": 126,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 201,
+          "requested": 100,
+          "rows": 4
+        },
+        {
+          "deficit": 0,
+          "effective": 300,
+          "requested": 100,
+          "rows": 2
+        },
+        {
+          "deficit": 0,
+          "effective": 1130,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 2600,
+          "requested": 100,
+          "rows": 2
+        },
+        {
+          "deficit": 0,
+          "effective": 2700,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3700,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3712,
+          "requested": 100,
+          "rows": 1
+        }
+      ],
+      "costs": {
+        "cumulative_sum_of_instrumented_runs": {
+          "cpu_seconds": 110.92829219800001,
+          "wall_seconds": 162.4863043250225
+        },
+        "historical_pilot": {
+          "cpu_seconds": 40.651092251,
+          "reported_parent_peak_rss_kib": 218376,
+          "wall_seconds": 63.02976137402584
+        },
+        "incremental_main": {
+          "cpu_seconds": 70.277199947,
+          "reported_parent_peak_rss_kib": 471648,
+          "wall_seconds": 99.45654295099666
+        }
+      },
+      "counts": {
+        "additional_admissible": 105,
+        "additional_attempted": 108,
+        "additional_verified": 105,
+        "context_variants": 200,
+        "export_deficit": 0,
+        "exported": 100,
+        "pilot_admissible": 136,
+        "pilot_attempted": 136,
+        "pilot_verified": 136,
+        "selected": 100,
+        "target": 100,
+        "total_admissible": 241,
+        "total_attempted": 244,
+        "total_verified": 241
+      },
+      "execution": {
+        "aggregate_cgroup_guard_verified": false,
+        "execution_manifest_sha256": "d0cd41f567e99449ac7614c59cecc5d84ce89b79dd3bde90364400bd7a40d6c5",
+        "phase": "report",
+        "returncode": 0,
+        "sampled_peak_cgroup_bytes": null,
+        "status": "completed",
+        "stop_reason": null
+      },
+      "new_linguistic_attempt_emissions": {
+        "generated": 105
+      },
+      "new_linguistic_validation_checks": {},
+      "pilot_reference_worker_costs": {
+        "worker_cpu_seconds": 8.982379,
+        "worker_peak_individual_rss_kib": 139332,
+        "worker_wall_seconds": 9.987166437014821
+      },
+      "stages": {
+        "capacity": {
+          "cpu_seconds": 15.699748956,
+          "details": {
+            "anchor_limit_excluded": 7439,
+            "attempted": 108,
+            "complete": false,
+            "new_profiled_contracts": 24,
+            "new_verified": 105,
+            "portability": {
+              "portable": 241
+            },
+            "profiled_contracts_completed": 48,
+            "statuses": {
+              "binding_limit": 3,
+              "verified_positive": 105
+            },
+            "verified_population": 241,
+            "worker_cpu_seconds": 6.158849000000001,
+            "worker_peak_individual_rss_kib": 203244,
+            "worker_wall_seconds": 7.13771935699333
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 207788,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "capacity",
+          "status": "completed",
+          "wall_seconds": 22.448991108991322
+        },
+        "composition": {
+          "cpu_seconds": 0.002500869999998656,
+          "details": {
+            "allocation": "exact",
+            "reference_deficit": 0,
+            "selected": 100,
+            "selection_sha256": "46bc0fd48b50303eb479980bd746b16e9734a5bf608752e7cec76a573e2e4a74",
+            "solver_states": 2,
+            "target": 100,
+            "within_verified_pool": "feasible"
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 206956,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "composition",
+          "status": "completed",
+          "wall_seconds": 0.004030531010357663
+        },
+        "independent_validation": {
+          "cpu_seconds": 3.867093369999999,
+          "details": {
+            "statuses": {
+              "verified": 100
+            },
+            "worker_cpu_seconds": 8.767099,
+            "worker_peak_individual_rss_kib": 473252,
+            "worker_wall_seconds": 10.33184525895922
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 471648,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "independent_validation",
+          "status": "completed",
+          "wall_seconds": 12.752987154992297
+        },
+        "integrity": {
+          "cpu_seconds": 0.092259416,
+          "details": {
+            "protocol_sha256": "73586f0210fab5a21324372c06743b2352702c5457a72062fa0277039a3889ef",
+            "verified_wheel_members": 93,
+            "versions": {
+              "paragraphqa": "0.1.8",
+              "pyparsing": "3.3.3",
+              "python": "3.12.3",
+              "rdflib": "7.6.0"
+            },
+            "wheel_sha256": "321f95ab79a89875ff89d4753c6b21883d4b29050d1fcc184e2ce6cebc4ef19e"
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 39636,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "integrity",
+          "status": "completed",
+          "wall_seconds": 0.09383807099948172
+        },
+        "lexical_preprocessing": {
+          "cpu_seconds": 0.160147139,
+          "details": {
+            "gap_entries": 1312,
+            "inverse_surface_count": 1352,
+            "inverse_surfaces_sha256": "f92c280105702e22c518e8b1b714b42480fe0255f6efca3736a66a2b14a6a22f",
+            "lexical_sha256": "79fb619dc962a0f1f406602b599f1f940c2067331b8384885e7c9481a5947a31"
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 63900,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "lexical_preprocessing",
+          "status": "completed",
+          "wall_seconds": 0.17168815499462653
+        },
+        "linguistic_admission": {
+          "cpu_seconds": 3.266163515999999,
+          "details": {
+            "accepted": 241,
+            "admissible_sha256": "f68464372a407d5242bffb776e2b89aa599dd43140d61da0872ce0023badf4d6",
+            "attempt_emissions": {
+              "generated": 105
+            },
+            "counts": {
+              "accepted": 241
+            },
+            "formulations_sha256": "245fc54af3fb2b158c9aea6afbd1a4f0fb3247971a159adc10f04f638131731b",
+            "incremental_accepted": 105,
+            "processed_incremental": 105,
+            "validation_feedback": {}
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 206956,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "linguistic_admission",
+          "status": "completed",
+          "wall_seconds": 3.2978726430010283
+        },
+        "metrics": {
+          "cpu_seconds": 6.384565284999994,
+          "details": {
+            "coverage": {
+              "D01": 1.0,
+              "D02": 1.0,
+              "D03": 1.0,
+              "D04": 1.0,
+              "D05": 1.0,
+              "D06": 1.0,
+              "D07": 1.0,
+              "D08": 0.9758454106280193,
+              "D09": 1.0
+            }
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 391352,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "metrics",
+          "status": "completed",
+          "wall_seconds": 19.831982856994728
+        },
+        "reuse": {
+          "cpu_seconds": 1.216232804,
+          "details": {
+            "admissible": 136,
+            "extended_selection_sha256": "7d7a2fa67c0b8ddcb4a3a12b14f6ab26d1e9ed95f30add5f428de9de3fbbafe0",
+            "pattern_catalogue_sha256": "0cbfcba2b2bed9e4c936387e23b6102882207ca185ed97d2b66684c45267fb57",
+            "planned_additional_contracts": 24,
+            "reused_contracts": 24,
+            "verified": 136
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 213576,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "reuse",
+          "status": "completed",
+          "wall_seconds": 1.2265754039981402
+        },
+        "snapshot": {
+          "cpu_seconds": 0.33097799799999994,
+          "details": {
+            "canonicalization": "paragraphqa-legacy-n3/1",
+            "file_sha256": "611d3b1cb6ae502ff87dc10e81deb60ac65075253eb495e3924a0936a08d17a6",
+            "graph_sha256": "ccf51f5c819379cd434031420c295c32d975db98a0b25ae33e132eb359effc04",
+            "triples": 10260
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 65480,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "snapshot",
+          "status": "completed",
+          "wall_seconds": 0.332918020998477
+        },
+        "validation_export": {
+          "cpu_seconds": 43.124603963000006,
+          "details": {
+            "context_rows": 200,
+            "context_size_histogram": [
+              {
+                "deficit": 0,
+                "effective": 30,
+                "requested": 30,
+                "rows": 72
+              },
+              {
+                "deficit": 0,
+                "effective": 31,
+                "requested": 30,
+                "rows": 2
+              },
+              {
+                "deficit": 0,
+                "effective": 33,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 34,
+                "requested": 30,
+                "rows": 2
+              },
+              {
+                "deficit": 0,
+                "effective": 35,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 36,
+                "requested": 30,
+                "rows": 2
+              },
+              {
+                "deficit": 0,
+                "effective": 37,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 38,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 40,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 50,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 56,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 60,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 84,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 126,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 201,
+                "requested": 30,
+                "rows": 4
+              },
+              {
+                "deficit": 0,
+                "effective": 300,
+                "requested": 30,
+                "rows": 2
+              },
+              {
+                "deficit": 0,
+                "effective": 1130,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 2600,
+                "requested": 30,
+                "rows": 2
+              },
+              {
+                "deficit": 0,
+                "effective": 2700,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 3700,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 3712,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 100,
+                "requested": 100,
+                "rows": 87
+              },
+              {
+                "deficit": 0,
+                "effective": 126,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 201,
+                "requested": 100,
+                "rows": 4
+              },
+              {
+                "deficit": 0,
+                "effective": 300,
+                "requested": 100,
+                "rows": 2
+              },
+              {
+                "deficit": 0,
+                "effective": 1130,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 2600,
+                "requested": 100,
+                "rows": 2
+              },
+              {
+                "deficit": 0,
+                "effective": 2700,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 3700,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 3712,
+                "requested": 100,
+                "rows": 1
+              }
+            ],
+            "formulations": 100,
+            "references": 100,
+            "snapshot_sha256": "ccf51f5c819379cd434031420c295c32d975db98a0b25ae33e132eb359effc04"
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 471648,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "validation_export",
+          "status": "completed",
+          "wall_seconds": 52.0486461600085
+        }
+      },
+      "structural_distributions": {
+        "families": {
+          "family-v1-chain": 17,
+          "family-v1-cycle": 14,
+          "family-v1-star": 37,
+          "family-v1-tree": 25,
+          "family-v1-triangle": 7
+        },
+        "parameter_counts": {
+          "0": 9,
+          "1": 74,
+          "2": 10,
+          "3": 7
+        }
+      },
+      "validated_dataset_manifest_sha256": "70a8099e776e5fbc863d0ce0be08085781aff4a60c3dd2c3dfb4e7e15cfdbd32"
+    },
+    "nobel": {
+      "D08": {
+        "coverage": 0.9601769911504425,
+        "eligible": 226,
+        "macro": {
+          "bounds": [
+            0.39841269841269844,
+            0.4791666666666667
+          ],
+          "decided_references": 78,
+          "eligible_references": 84,
+          "value": 0.4316239316239316
+        },
+        "measured": 217,
+        "micro": {
+          "bounds": [
+            0.3672566371681416,
+            0.40707964601769914
+          ],
+          "value": 0.3824884792626728
+        },
+        "scope": "conditional",
+        "statuses": {
+          "binding_limit": 9,
+          "changed": 83,
+          "unchanged": 134
+        },
+        "unknown": 9
+      },
+      "D09": [
+        {
+          "deficits": {
+            "0": 100
+          },
+          "effective_sizes": {
+            "1032": 1,
+            "113": 1,
+            "1239": 1,
+            "139": 1,
+            "2051": 1,
+            "246": 1,
+            "2732": 1,
+            "297": 1,
+            "298": 1,
+            "30": 78,
+            "3033": 1,
+            "3054": 1,
+            "31": 1,
+            "350": 1,
+            "363": 1,
+            "3830": 1,
+            "3873": 1,
+            "40": 1,
+            "4028": 1,
+            "43": 1,
+            "5035": 1,
+            "52": 1,
+            "54": 1
+          },
+          "eligible": 100,
+          "requested_size": 30,
+          "value": 0.6223333333333333
+        },
+        {
+          "deficits": {
+            "0": 100
+          },
+          "effective_sizes": {
+            "100": 83,
+            "1032": 1,
+            "113": 1,
+            "1239": 1,
+            "139": 1,
+            "2051": 1,
+            "246": 1,
+            "2732": 1,
+            "297": 1,
+            "298": 1,
+            "3033": 1,
+            "3054": 1,
+            "350": 1,
+            "363": 1,
+            "3830": 1,
+            "3873": 1,
+            "4028": 1,
+            "5035": 1
+          },
+          "eligible": 100,
+          "requested_size": 100,
+          "value": 0.7606999999999999
+        }
+      ],
+      "context_histogram": [
+        {
+          "deficit": 0,
+          "effective": 30,
+          "requested": 30,
+          "rows": 78
+        },
+        {
+          "deficit": 0,
+          "effective": 31,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 40,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 43,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 52,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 54,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 113,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 139,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 246,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 297,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 298,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 350,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 363,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 1032,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 1239,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 2051,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 2732,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3033,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3054,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3830,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3873,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 4028,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 5035,
+          "requested": 30,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 100,
+          "requested": 100,
+          "rows": 83
+        },
+        {
+          "deficit": 0,
+          "effective": 113,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 139,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 246,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 297,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 298,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 350,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 363,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 1032,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 1239,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 2051,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 2732,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3033,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3054,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3830,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 3873,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 4028,
+          "requested": 100,
+          "rows": 1
+        },
+        {
+          "deficit": 0,
+          "effective": 5035,
+          "requested": 100,
+          "rows": 1
+        }
+      ],
+      "costs": {
+        "cumulative_sum_of_instrumented_runs": {
+          "cpu_seconds": 337.966637423,
+          "wall_seconds": 463.0363439810026
+        },
+        "historical_pilot": {
+          "cpu_seconds": 123.62006124599999,
+          "reported_parent_peak_rss_kib": 391772,
+          "wall_seconds": 187.07058668001264
+        },
+        "incremental_main": {
+          "cpu_seconds": 214.34657617700003,
+          "reported_parent_peak_rss_kib": 795756,
+          "wall_seconds": 275.96575730098994
+        }
+      },
+      "counts": {
+        "additional_admissible": 90,
+        "additional_attempted": 95,
+        "additional_verified": 91,
+        "context_variants": 200,
+        "export_deficit": 0,
+        "exported": 100,
+        "pilot_admissible": 90,
+        "pilot_attempted": 104,
+        "pilot_verified": 103,
+        "selected": 100,
+        "target": 100,
+        "total_admissible": 180,
+        "total_attempted": 199,
+        "total_verified": 194
+      },
+      "execution": {
+        "aggregate_cgroup_guard_verified": false,
+        "execution_manifest_sha256": "d0cd41f567e99449ac7614c59cecc5d84ce89b79dd3bde90364400bd7a40d6c5",
+        "phase": "report",
+        "returncode": 0,
+        "sampled_peak_cgroup_bytes": null,
+        "status": "completed",
+        "stop_reason": null
+      },
+      "new_linguistic_attempt_emissions": {
+        "generated": 90,
+        "lexical_context_withheld": 1
+      },
+      "new_linguistic_validation_checks": {},
+      "pilot_reference_worker_costs": {
+        "worker_cpu_seconds": 23.776728000000002,
+        "worker_peak_individual_rss_kib": 325048,
+        "worker_wall_seconds": 24.923345867922762
+      },
+      "stages": {
+        "capacity": {
+          "cpu_seconds": 39.850332617999996,
+          "details": {
+            "anchor_limit_excluded": 8119,
+            "attempted": 95,
+            "complete": false,
+            "new_profiled_contracts": 24,
+            "new_verified": 91,
+            "portability": {
+              "ineligible": 4,
+              "portable": 190
+            },
+            "profiled_contracts_completed": 48,
+            "statuses": {
+              "binding_limit": 4,
+              "verified_positive": 91
+            },
+            "verified_population": 194,
+            "worker_cpu_seconds": 14.492488999999999,
+            "worker_peak_individual_rss_kib": 396312,
+            "worker_wall_seconds": 15.2842441919056
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 403040,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "capacity",
+          "status": "completed",
+          "wall_seconds": 55.35530892900715
+        },
+        "composition": {
+          "cpu_seconds": 0.0024861549999997123,
+          "details": {
+            "allocation": "exact",
+            "reference_deficit": 0,
+            "selected": 100,
+            "selection_sha256": "d8e65d3082e8f2d033a103a3245d83f9b2097bf138ad9bc325ce2ed8525e97ae",
+            "solver_states": 2,
+            "target": 100,
+            "within_verified_pool": "feasible"
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 382988,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "composition",
+          "status": "completed",
+          "wall_seconds": 0.003995899998699315
+        },
+        "independent_validation": {
+          "cpu_seconds": 7.188777324,
+          "details": {
+            "statuses": {
+              "verified": 100
+            },
+            "worker_cpu_seconds": 10.319231,
+            "worker_peak_individual_rss_kib": 800008,
+            "worker_wall_seconds": 11.95859847695101
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 795756,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "independent_validation",
+          "status": "completed",
+          "wall_seconds": 17.627129423999577
+        },
+        "integrity": {
+          "cpu_seconds": 0.098745343,
+          "details": {
+            "protocol_sha256": "73586f0210fab5a21324372c06743b2352702c5457a72062fa0277039a3889ef",
+            "verified_wheel_members": 93,
+            "versions": {
+              "paragraphqa": "0.1.8",
+              "pyparsing": "3.3.3",
+              "python": "3.12.3",
+              "rdflib": "7.6.0"
+            },
+            "wheel_sha256": "321f95ab79a89875ff89d4753c6b21883d4b29050d1fcc184e2ce6cebc4ef19e"
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 39912,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "integrity",
+          "status": "completed",
+          "wall_seconds": 0.10077392400125973
+        },
+        "lexical_preprocessing": {
+          "cpu_seconds": 1.2294928950000001,
+          "details": {
+            "gap_entries": 26,
+            "inverse_surface_count": 4252,
+            "inverse_surfaces_sha256": "5414fdf3c1f29e16484429126284b15bef95b63fd111fd4f46878b778e44955b",
+            "lexical_sha256": "c6a64e9c0ee2ed695a22647602bfe53b19c640d45d8933ace82238ff419e06ad"
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 149948,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "lexical_preprocessing",
+          "status": "completed",
+          "wall_seconds": 1.242980926996097
+        },
+        "linguistic_admission": {
+          "cpu_seconds": 4.887411738000004,
+          "details": {
+            "accepted": 180,
+            "admissible_sha256": "3d42f742eff866f3a11d4e14cace54cb8778ad8c6de2df7890f23698f655195c",
+            "attempt_emissions": {
+              "generated": 90,
+              "lexical_context_withheld": 1
+            },
+            "counts": {
+              "accepted": 180,
+              "unsupported": 14
+            },
+            "formulations_sha256": "14d0caafb7fd936d0b2dc1eaa309e88639da98e41156c2175646c37c5cb3cf58",
+            "incremental_accepted": 90,
+            "processed_incremental": 91,
+            "validation_feedback": {}
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 382988,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "linguistic_admission",
+          "status": "completed",
+          "wall_seconds": 4.91674541599059
+        },
+        "metrics": {
+          "cpu_seconds": 10.594308094000013,
+          "details": {
+            "coverage": {
+              "D01": 1.0,
+              "D02": 1.0,
+              "D03": 1.0,
+              "D04": 1.0,
+              "D05": 1.0,
+              "D06": 1.0,
+              "D07": 1.0,
+              "D08": 0.9601769911504425,
+              "D09": 1.0
+            }
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 688044,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "metrics",
+          "status": "completed",
+          "wall_seconds": 46.05236577700998
+        },
+        "reuse": {
+          "cpu_seconds": 3.318161497,
+          "details": {
+            "admissible": 90,
+            "extended_selection_sha256": "07d654efd343076e7d36b6e9b0295df52e2ec97cb11f359bf415542f863c0006",
+            "pattern_catalogue_sha256": "ffb45aa1258197c509642ace73f0f26572bfa46c8a318486755422d0a188bf89",
+            "planned_additional_contracts": 24,
+            "reused_contracts": 24,
+            "verified": 103
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 448892,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "reuse",
+          "status": "completed",
+          "wall_seconds": 3.338015634988551
+        },
+        "snapshot": {
+          "cpu_seconds": 1.754600969,
+          "details": {
+            "canonicalization": "paragraphqa-legacy-n3/1",
+            "file_sha256": "65318db066dcb0ce62094679f064102b3eff9149fcf98ba93614543a6685b5d5",
+            "graph_sha256": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+            "triples": 43881
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 172296,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "snapshot",
+          "status": "completed",
+          "wall_seconds": 1.7565843119955389
+        },
+        "validation_export": {
+          "cpu_seconds": 152.611036868,
+          "details": {
+            "context_rows": 200,
+            "context_size_histogram": [
+              {
+                "deficit": 0,
+                "effective": 30,
+                "requested": 30,
+                "rows": 78
+              },
+              {
+                "deficit": 0,
+                "effective": 31,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 40,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 43,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 52,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 54,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 113,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 139,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 246,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 297,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 298,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 350,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 363,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 1032,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 1239,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 2051,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 2732,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 3033,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 3054,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 3830,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 3873,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 4028,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 5035,
+                "requested": 30,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 100,
+                "requested": 100,
+                "rows": 83
+              },
+              {
+                "deficit": 0,
+                "effective": 113,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 139,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 246,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 297,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 298,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 350,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 363,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 1032,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 1239,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 2051,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 2732,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 3033,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 3054,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 3830,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 3873,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 4028,
+                "requested": 100,
+                "rows": 1
+              },
+              {
+                "deficit": 0,
+                "effective": 5035,
+                "requested": 100,
+                "rows": 1
+              }
+            ],
+            "formulations": 100,
+            "references": 100,
+            "snapshot_sha256": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d"
+          },
+          "failure_reason": null,
+          "peak_rss_kib": 795756,
+          "rss_scope": "stage_high_water_mark",
+          "stage": "validation_export",
+          "status": "completed",
+          "wall_seconds": 163.19898648100207
+        }
+      },
+      "structural_distributions": {
+        "families": {
+          "family-v1-chain": 24,
+          "family-v1-cycle": 29,
+          "family-v1-direct": 3,
+          "family-v1-star": 20,
+          "family-v1-tree": 6,
+          "family-v1-triangle": 18
+        },
+        "parameter_counts": {
+          "0": 12,
+          "1": 66,
+          "2": 22
+        }
+      },
+      "validated_dataset_manifest_sha256": "44224a1deba8f3853edfc289d2d30021c93c1f05e9205a75d0d096859c72041d"
+    }
+  },
+  "norm_sha256": "ccfa6fdcb92aac912b2f1b26565a6a5d6fdc4a44aae8af31410e3044756df293",
+  "ontoomics": {
+    "confirmed_discovery": {
+      "aggregate_peak_bytes": 21252513792,
+      "cpu_seconds": 300.67,
+      "dataset_exported": false,
+      "discovery_timeout_wall_seconds": 300.87,
+      "ingested": true,
+      "lexical_preprocessing_completed": true,
+      "local_receipt_found": false,
+      "memory_supervisor_stop": false,
+      "origin": "owner_confirmation"
+    },
+    "dataset_metrics": null,
+    "snapshot": {
+      "blank_nodes": 788461,
+      "canonicalization": "paragraphqa-experimental-component-c14n/1",
+      "file_sha256": "f4ac2c23aa2664c17e2ef812cf78f9a11d701639ac400fdff787df76baf370dc",
+      "graph_sha256": "aa162d4b07c4b2fe9d37b1156a7fa248a2ea0b3c98d238dae5d1d29a78e93fb6",
+      "iri_terms": 58540,
+      "literals": 384961,
+      "predicates": 83,
+      "triples": 5569591
+    }
+  },
+  "simple": {
+    "direct_unary_capacity": 19,
+    "native_distributions": [
+      {
+        "buckets": [
+          {
+            "available": 24,
+            "available_share": 0.018764659890539485,
+            "count": 60,
+            "deficit": 60,
+            "id": "direct",
+            "pool_deficit": 36,
+            "selected": 0,
+            "selected_share": null,
+            "where": {
+              "family_id": "family-v1-direct"
+            }
+          },
+          {
+            "available": 230,
+            "available_share": 0.17982799061767005,
+            "count": 30,
+            "deficit": 30,
+            "id": "chain",
+            "pool_deficit": 0,
+            "selected": 0,
+            "selected_share": null,
+            "where": {
+              "family_id": "family-v1-chain"
+            }
+          },
+          {
+            "available": 388,
+            "available_share": 0.3033620015637217,
+            "count": 10,
+            "deficit": 10,
+            "id": "star",
+            "pool_deficit": 0,
+            "selected": 0,
+            "selected_share": null,
+            "where": {
+              "family_id": "family-v1-star"
+            }
+          },
+          {
+            "available": 365,
+            "available_share": 0.28537920250195464,
+            "count": 0,
+            "deficit": 0,
+            "id": "tree",
+            "pool_deficit": 0,
+            "selected": 0,
+            "selected_share": null,
+            "where": {
+              "family_id": "family-v1-tree"
+            }
+          }
+        ],
+        "disjoint": true,
+        "name": "topology_exact_cells",
+        "quota_fulfilment": 0.0,
+        "tv": null
+      },
+      {
+        "buckets": [
+          {
+            "available": 611,
+            "available_share": 0.47771696637998434,
+            "count": 100,
+            "deficit": 100,
+            "id": "unary",
+            "pool_deficit": 0,
+            "selected": 0,
+            "selected_share": null,
+            "where": {
+              "answer_arity": 1
+            }
+          }
+        ],
+        "disjoint": true,
+        "name": "projection",
+        "quota_fulfilment": 0.0,
+        "tv": null
+      }
+    ],
+    "native_feasibility": "indeterminate",
+    "pool_distribution": {
+      "joint": {
+        "chain|multi": 139,
+        "chain|unary": 91,
+        "cycle_or_triangle|multi": 134,
+        "cycle_or_triangle|unary": 138,
+        "direct|multi": 5,
+        "direct|unary": 19,
+        "star|multi": 217,
+        "star|unary": 171,
+        "tree|multi": 173,
+        "tree|unary": 192
+      },
+      "marginals": {
+        "chain": 230,
+        "cycle_or_triangle": 272,
+        "direct": 24,
+        "multi": 668,
+        "star": 388,
+        "tree": 365,
+        "unary": 611
+      },
+      "total": 1279
+    },
+    "shortfall": 41,
+    "solver_states": 1,
+    "target": 60,
+    "wall_seconds": 0.023005623996141367,
+    "within_pool": "infeasible"
+  },
+  "sources": {
+    "legacy-canonicalization-run": {
+      "archive_sha256": "73208f3da280e0b9a3dcb8a6a13b8aa0d8ac5aaec056c3286e694f1fcaaf21a7",
+      "files_verified": 10
+    },
+    "component-preflight-run": {
+      "archive_sha256": "55266e01f5b88904a8068ae660a1fe6d8c924379d148f4cd0c087c288e0a8da5",
+      "files_verified": 12
+    },
+    "12-experimental-protocol-final": {
+      "files_verified": 19,
+      "manifest_sha256": "c4e49b1cc7c46af40c15a9a33200ca228eae1b2131d321a7eb7e2f66bb7bffdf"
+    },
+    "18-ontoomics-extended-pilot": {
+      "files_verified": 23,
+      "manifest_sha256": "d1543e76bfb2849f950dd15ec7847b0208749d25b4646aad5dbe971c22860e6d"
+    },
+    "20-main-local-generation": {
+      "files_verified": 19,
+      "manifest_sha256": "532fb4086de729f664b269fb6144439e22879f9e2fb26ac9f6776b4d8375147e"
+    },
+    "21-controlled-parametrization": {
+      "files_verified": 16,
+      "manifest_sha256": "83c0100570f65af6968f0d7046675c73d6073a5aa4c2045edbafc2ed75edec71"
+    }
+  },
+  "ticket": "20-E/F"
+}

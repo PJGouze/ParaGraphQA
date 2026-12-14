@@ -1,0 +1,42 @@
+evaluation,dataset,stage,wall_seconds,parent_cpu_seconds,parent_peak_rss_kib,accounting
+cross_domain,flight-2,capacity,22.448991108991322,15.699748956,207788,stage
+cross_domain,flight-2,composition,0.004030531010357663,0.002500869999998656,206956,stage
+cross_domain,flight-2,independent_validation,12.752987154992297,3.867093369999999,471648,nested
+cross_domain,flight-2,integrity,0.09383807099948172,0.092259416,39636,stage
+cross_domain,flight-2,lexical_preprocessing,0.17168815499462653,0.160147139,63900,stage
+cross_domain,flight-2,linguistic_admission,3.2978726430010283,3.266163515999999,206956,stage
+cross_domain,flight-2,metrics,19.831982856994728,6.384565284999994,391352,stage
+cross_domain,flight-2,reuse,1.2265754039981402,1.216232804,213576,stage
+cross_domain,flight-2,snapshot,0.332918020998477,0.33097799799999994,65480,stage
+cross_domain,flight-2,validation_export,52.0486461600085,43.124603963000006,471648,stage
+cross_domain,flight-2,cumulative_sum_of_instrumented_runs,162.4863043250225,110.92829219800001,,summary
+cross_domain,flight-2,historical_pilot,63.02976137402584,40.651092251,218376,summary
+cross_domain,flight-2,incremental_main,99.45654295099666,70.277199947,471648,summary
+cross_domain,nobel,capacity,55.35530892900715,39.850332617999996,403040,stage
+cross_domain,nobel,composition,0.003995899998699315,0.0024861549999997123,382988,stage
+cross_domain,nobel,independent_validation,17.627129423999577,7.188777324,795756,nested
+cross_domain,nobel,integrity,0.10077392400125973,0.098745343,39912,stage
+cross_domain,nobel,lexical_preprocessing,1.242980926996097,1.2294928950000001,149948,stage
+cross_domain,nobel,linguistic_admission,4.91674541599059,4.887411738000004,382988,stage
+cross_domain,nobel,metrics,46.05236577700998,10.594308094000013,688044,stage
+cross_domain,nobel,reuse,3.338015634988551,3.318161497,448892,stage
+cross_domain,nobel,snapshot,1.7565843119955389,1.754600969,172296,stage
+cross_domain,nobel,validation_export,163.19898648100207,152.611036868,795756,stage
+cross_domain,nobel,cumulative_sum_of_instrumented_runs,463.0363439810026,337.966637423,,summary
+cross_domain,nobel,historical_pilot,187.07058668001264,123.62006124599999,391772,summary
+cross_domain,nobel,incremental_main,275.96575730098994,214.34657617700003,795756,summary
+controllability,Balanced,composition,0.024210864008637145,0.02298885000000439,1067260,stage
+controllability,Balanced,contextualization,71.25366281099559,4.527420547999995,1067260,stage
+controllability,Balanced,export,13.040457900002366,13.028540174999996,1081880,stage
+controllability,Balanced,metrics,25.04735400401114,7.9320188119999955,1081880,stage
+controllability,Balanced,validation,17.117473335994873,3.0970275040000033,1067260,stage
+controllability,Chain-oriented unary,composition,0.0187261670071166,0.017301097999999904,790628,stage
+controllability,Chain-oriented unary,contextualization,52.22086579899769,2.7190642240000003,790628,stage
+controllability,Chain-oriented unary,export,4.878247774002375,4.875269911,833228,stage
+controllability,Chain-oriented unary,metrics,14.93764044099953,4.448493565,833228,stage
+controllability,Chain-oriented unary,validation,8.576436037008534,1.8618803229999994,790628,stage
+controllability,Relational,composition,0.023151649002102204,0.021655160999998202,833228,stage
+controllability,Relational,contextualization,76.06655737200344,4.665263052,835268,stage
+controllability,Relational,export,13.16173489499488,13.148383061999997,1067260,stage
+controllability,Relational,metrics,24.14950935500383,8.452336347000006,1067260,stage
+controllability,Relational,validation,11.287360499001807,2.317192586000001,833228,stage

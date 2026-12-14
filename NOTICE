@@ -1,0 +1,12 @@
+ParaGraphQA
+Software author: Pierre-Jean Gouze
+
+The Explorer embeds Cytoscape.js 3.33.1.
+Copyright (c) 2016-2025, The Cytoscape Consortium.
+Cytoscape.js is distributed under the MIT license. Its complete notice is
+included at src/paragraphqa/explorer/assets/CYTOSCAPE-LICENSE.txt in source
+and paragraphqa/explorer/assets/CYTOSCAPE-LICENSE.txt in the wheel.
+Third-party dependencies are declared and are distributed separately.
+
+Repository license scope, CC BY 4.0 terms and companion notices are
+documented in LICENSING.md.

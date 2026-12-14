@@ -1,0 +1,6 @@
+@prefix ex: <https://example.org/kgrag-release-audit/> .
+ex:alice ex:visits ex:library .
+ex:bob ex:visits ex:museum .
+ex:library ex:locatedIn ex:town .
+ex:museum ex:locatedIn ex:town .
+ex:town ex:note "Synthetic site." .

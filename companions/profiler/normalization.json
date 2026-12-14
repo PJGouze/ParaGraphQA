@@ -1,0 +1,16 @@
+{
+  "protocol_version": "20-A.4",
+  "engine_version": "0.1.7",
+  "result_schema_version": "1.0.0",
+  "axes": {
+    "D01": {"transform": "saturating", "scale": 4, "offset": 0},
+    "D02": {"transform": "saturating", "scale": 15, "offset": 1},
+    "D03": {"transform": "saturating", "scale": 15, "offset": 1},
+    "D04": {"transform": "saturating", "scale": 16, "offset": 0},
+    "D05": {"transform": "saturating", "scale": 2, "offset": 1},
+    "D06": {"transform": "saturating", "scale": 32, "offset": 0},
+    "D07": {"transform": "identity"},
+    "D08": {"transform": "identity"},
+    "D09": {"transform": "identity"}
+  }
+}

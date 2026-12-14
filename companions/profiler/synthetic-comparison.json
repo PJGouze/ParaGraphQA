@@ -1,0 +1,19 @@
+{
+  "datasets": [
+    {
+      "label": "Synthetic complete",
+      "report": "fixtures/complete.json",
+      "d09_stratum": "55ba3e48b78591a6d0cd58e5dd9b4a26603b19fdbfa9eb764f925b7ff584ebf4"
+    },
+    {
+      "label": "Synthetic conditional",
+      "report": "fixtures/conditional.json",
+      "d09_stratum": "55ba3e48b78591a6d0cd58e5dd9b4a26603b19fdbfa9eb764f925b7ff584ebf4"
+    },
+    {
+      "label": "Synthetic display limits",
+      "report": "fixtures/limits.json",
+      "d09_stratum": "55ba3e48b78591a6d0cd58e5dd9b4a26603b19fdbfa9eb764f925b7ff584ebf4"
+    }
+  ]
+}
