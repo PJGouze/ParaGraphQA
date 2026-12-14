@@ -4,7 +4,7 @@ version = "0.1.9"
 description = "A Framework for Parameterized Generation of Explainable KGQA Datasets"
 readme = "README.md"
 authors = [{name = "Pierre-Jean Gouze"}]
-license = "Apache-2.0"
+license = "Apache-2.0 AND CC-BY-4.0 AND MIT"
 license-files = ["LICENSE", "NOTICE", "src/paragraphqa/explorer/assets/CYTOSCAPE-LICENSE.txt"]
 requires-python = "==3.12.3"
 dependencies = [
@@ -19,7 +19,7 @@ explorer = ["streamlit==1.67.0", "jsonschema==4.26.0"]
 paragraphqa = "paragraphqa.cli:main"
 
 [tool.poetry]
-include = [{path = "REPRODUCIBILITY.md", format = "sdist"}, {path = "tests", format = "sdist"}, {path = "docs", format = "sdist"}, {path = "CITATION.cff", format = "sdist"}, {path = "codemeta.json", format = "sdist"}, {path = "CHANGELOG.md", format = "sdist"}]
+include = [{path = "LICENSING.md", format = "sdist"}, {path = "REPRODUCIBILITY.md", format = "sdist"}, {path = "tests", format = "sdist"}, {path = "docs", format = "sdist"}, {path = "CITATION.cff", format = "sdist"}, {path = "codemeta.json", format = "sdist"}, {path = "CHANGELOG.md", format = "sdist"}]
 packages = [{include = "paragraphqa", from = "src"}]
 
 [build-system]

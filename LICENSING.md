@@ -13,4 +13,4 @@ Packaging metadata, dependency lock files, schemas, and machine-readable integri
 
 For CC BY 4.0 material, credit ParaGraphQA and Pierre-Jean Gouze, identify the individual artifact and the license, and indicate any changes when sharing an adaptation. See the [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode).
 
-Third-party materials retain their own terms. See the [software notice](NOTICE), the [Cytoscape.js MIT notice](src/paragraphqa/explorer/assets/CYTOSCAPE-LICENSE.txt) and the [DejaVu font notice](companions/aggregate/FONT-NOTICE.txt) for embedded PDF font subsets. External graphs and third-party dependency wheels are outside this repository.
+Third-party materials retain their own terms. See the [software notice](NOTICE), the [Cytoscape.js MIT notice](src/paragraphqa/explorer/assets/CYTOSCAPE-LICENSE.txt) and the DejaVu font notice at `companions/aggregate/FONT-NOTICE.txt` for embedded PDF font subsets. External graphs and third-party dependency wheels are outside this repository.
